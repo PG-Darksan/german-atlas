@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ドイツ語＆ドイツ文化アトラス（Deutsch Atlas）— 日本人のためのドイツ語学習・文化・主要12都市ガイド</title>
+  <meta
+    name="description"
+    content="日本人がゼロからドイツ語を体系的に学べる無料Web学習サイト。ネイティブ音声付き30文字アルファベット＆発音ルール、名詞の性（der/die/das）・4格変化・動詞活用＆語順シミュレーター、厳選フレーズ30選＆単語帳、ドイツの文化・暮らし、インタラクティブ地図で巡る主要12都市、総合クイズまで一冊に凝縮。"
+  />
+  <meta name="theme-color" content="#1D3552" />
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ドイツ語＆ドイツ文化アトラス（Deutsch Atlas）" />
+  <meta property="og:title" content="ドイツ語＆ドイツ文化アトラス（Deutsch Atlas）" />
+  <meta
+    property="og:description"
+    content="日本人向けドイツ語学習（音声・発音・4格変化・動詞活用・フレーズ・単語帳）＋ドイツの文化・暮らし＆主要12都市ガイドをまとめたインタラクティブWeb事典。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/german-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/german-atlas/assets/hero-deutschland.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://pg-darksan.github.io/german-atlas/" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "ドイツ語＆ドイツ文化アトラス（Deutsch Atlas）",
+      "url": "https://pg-darksan.github.io/german-atlas/",
+      "description": "日本人向けにドイツ語の発音・文法・実践会話と、ドイツの文化・生活習慣・主要12都市をインタラクティブに解説するWeb学習サイト。"
+    }
+  </script>
+</head>
+<body>
+  <!-- ======================================================================
+       STICKY HEADER, SPEECH SPEED CONTROL & LIVE VISITOR BADGE
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ドイツ語アトラス トップへ">
+        <span class="brand-mark" aria-hidden="true">ß</span>
+        <span class="brand-text">
+          <span class="brand-title">ドイツ語アトラス</span>
+          <span class="brand-sub">Deutsch Atlas</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="#pronunciation">発音と文字</a>
+        <a href="#grammar">文法ラボ</a>
+        <a href="#phrases">フレーズ・単語</a>
+        <a href="#culture">ドイツ文化</a>
+        <a href="#cities">主要12都市</a>
+        <a href="#quiz">総合クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="speed-toggle"
+          id="speech-speed-toggle"
+          aria-pressed="false"
+          title="ドイツ語音声の再生速度を切り替え"
+        >
+          <span class="speed-text-long">音声：</span><span class="speed-val">1.0x 標準</span>
+        </button>
+
+        <a class="header-vc" href="#visitor-counter" title="来客数カウンターの詳細を見る">
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-vc-label">来客数</span>
+          <span class="header-vc-num" id="header-visitor-count">---</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-overline">JAPANESE TO GERMAN LEARNING &amp; CULTURE GUIDE</p>
+          <h1 class="hero-title">
+            ことばの仕組みと街の風景から、<br />ドイツをまるごと学ぶ。
+            <span class="hero-title-sub">Deutsch lernen &amp; Deutschland entdecken</span>
+          </h1>
+          <p class="hero-desc">
+            実はローマ字読みに近く、日本語の「助詞」や英語の知識をそのまま活かせるドイツ語。ネイティブ音声付きの発音ボード、名詞の性・4格変化・動詞活用シミュレーター、旅行＆日常フレーズから、パンと日曜の静寂法、主要12都市の地図ガイドまでを日本人目線で丁寧にまとめました。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-start-learning" href="#pronunciation">発音と文字から始める →</a>
+            <a class="btn btn-secondary" id="hero-explore-cities" href="#cities">ドイツ主要12都市マップ</a>
+          </div>
+
+          <div class="hero-highlights" aria-label="サイト収録コンテンツの概要">
+            <div>
+              <span class="hero-stat-num">30文字＋音声</span>
+              <span class="hero-stat-label">Ä・Ö・Ü・ß と10大発音則</span>
+            </div>
+            <div>
+              <span class="hero-stat-num">4格・12動詞</span>
+              <span class="hero-stat-label">動く文法＆語順ラボ</span>
+            </div>
+            <div>
+              <span class="hero-stat-num">8文化・12都市</span>
+              <span class="hero-stat-label">歴史・食・暮らし＆地図</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-figure">
+            <img
+              src="./assets/hero-deutschland.jpg"
+              width="1376"
+              height="768"
+              alt="夕暮れのドイツの木組みの街並みと石橋、丘の上の古城"
+              decoding="async"
+            />
+            <figcaption class="hero-figure-caption">
+              <span>木組み建築（Fachwerk）と古城が息づくドイツの風景</span>
+              <span style="opacity:0.85;">Deutschland</span>
+            </figcaption>
+          </figure>
+
+          <!-- Word of the Day Interactive Card -->
+          <div class="wotd-card" aria-label="今日のドイツ語">
+            <div class="wotd-head">
+              <span class="wotd-kicker">Wort des Tages ・ 今日のドイツ語</span>
+              <div class="wotd-controls">
+                <button type="button" class="speak-btn" id="wotd-speak-btn" data-speak="das Fernweh">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+                  <span>発音を聴く</span>
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" id="wotd-next-btn">次の単語 ↻</button>
+              </div>
+            </div>
+            <div class="wotd-main">
+              <span id="wotd-gender"></span>
+              <h2 class="wotd-word" id="wotd-word">Fernweh</h2>
+              <span class="wotd-reading" id="wotd-reading">フェルンヴェー [ˈfɛʁnveː]</span>
+            </div>
+            <p class="wotd-meaning" id="wotd-meaning"></p>
+            <p class="wotd-note" id="wotd-note"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 1: 発音とアルファベット完全ガイド
+         ==================================================================== -->
+    <section class="section" id="pronunciation">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker">01 · Aussprache &amp; Alphabet</p>
+          <h2 class="section-title">発音とアルファベット30文字<span class="de-accent">Aussprache</span></h2>
+          <p class="section-lead">
+            ドイツ語の最大の魅力は「綴りと発音の規則性」が非常に高いこと。英語26文字に加えて <strong>Ä・Ö・Ü（ウムラウト）</strong>と <strong>ß（エスツェット）</strong>の4文字、そして10個の基本ルールを覚えれば、初めて見る看板やメニューもそのまま読めるようになります。文字をクリックしてネイティブ音声を確認しましょう。
+          </p>
+        </header>
+
+        <div class="pron-layout">
+          <div class="card-surface">
+            <h3 class="panel-subtitle">インタラクティブ30文字ボード</h3>
+            <p class="panel-hint">文字をタップするとドイツ語音声が再生され、右の解説パネルに口の形と例文が表示されます（赤系タイルはドイツ語固有文字）。</p>
+            <div class="alphabet-grid" id="alphabet-grid" role="group" aria-label="ドイツ語アルファベット一覧"></div>
+          </div>
+
+          <aside class="card-surface alpha-inspector" id="alpha-inspector" aria-live="polite"></aside>
+        </div>
+
+        <div class="rules-heading-row">
+          <h3 class="panel-subtitle" style="margin:0;">日本人学習者が押さえるべき発音ルール 10選</h3>
+          <span style="font-size:0.84rem; color:var(--ink-muted);">各単語チップをクリックするとドイツ語で読み上げます</span>
+        </div>
+        <div class="pron-rules-grid" id="pron-rules-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: インタラクティブ文法ラボ
+         ==================================================================== -->
+    <section class="section section-alt" id="grammar">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker">02 · Grammatik-Labor</p>
+          <h2 class="section-title">動かして理解する文法ラボ<span class="de-accent">Grammatik</span></h2>
+          <p class="section-lead">
+            ドイツ語文法は「パズルのように論理的」です。最初につまずきやすい<strong>名詞の3つの性</strong>、<strong>4つの格変化</strong>、<strong>動詞活用とV2語順（枠構造）</strong>を、日本語の助詞や英語との共通点と結びつけながら体感しましょう。
+          </p>
+        </header>
+
+        <div class="tab-bar" role="tablist" aria-label="文法ラボのタブ">
+          <button type="button" class="tab-btn is-active" id="tab-gender" role="tab" aria-selected="true" data-grammar-tab="gender">1. 名詞の性 (der / die / das)</button>
+          <button type="button" class="tab-btn" id="tab-cases" role="tab" aria-selected="false" data-grammar-tab="cases">2. 4格変化シミュレーター</button>
+          <button type="button" class="tab-btn" id="tab-verbs" role="tab" aria-selected="false" data-grammar-tab="verbs">3. 動詞活用 ＆ V2語順ラボ</button>
+          <button type="button" class="tab-btn" id="tab-cognates" role="tab" aria-selected="false" data-grammar-tab="cognates">4. 日本語の外来語 ＆ 英語比較</button>
+        </div>
+
+        <!-- TAB 1: Grammatical Gender -->
+        <div class="grammar-panel" data-grammar-panel="gender" role="tabpanel" aria-labelledby="tab-gender">
+          <div class="gender-grid">
+            <article class="gender-card is-der">
+              <div class="gender-card-head">
+                <span class="gender-article">der</span>
+                <span class="gender-ratio">男性名詞（約46%）</span>
+              </div>
+              <ul class="gender-list">
+                <li><strong>自然の男性・職業：</strong>der Mann（男）, der Vater（父）, der Arzt（医師）</li>
+                <li><strong>曜日・月・季節・方角・天気：</strong>der Montag（月曜）, der Sommer（夏）, der Regen（雨）</li>
+                <li><strong>アルコール飲料（ビール以外！）：</strong>der Wein（ワイン）, der Sekt（発泡酒）</li>
+                <li><strong>見分けやすい語尾：</strong><span class="gender-suffix">-er, -ig, -ling, -ismus, -or</span>（der Lehrer, der König）</li>
+              </ul>
+            </article>
+
+            <article class="gender-card is-die">
+              <div class="gender-card-head">
+                <span class="gender-article">die</span>
+                <span class="gender-ratio">女性名詞（約34%）</span>
+              </div>
+              <ul class="gender-list">
+                <li><strong>自然の女性・女性の職業 (-in)：</strong>die Frau（女）, die Lehrerin（女性教師）</li>
+                <li><strong>ほぼ100%女性の鉄板語尾：</strong><span class="gender-suffix">-ung, -heit, -keit, -schaft, -tion, -tät</span>（die Zeitung, die Freiheit, die Universität）</li>
+                <li><strong>-e で終わる2音節名詞の大半：</strong>die Straße（通り）, die Blume（花）, die Lampe（ランプ）</li>
+                <li><strong>複数形は性にかかわらず常に die：</strong>die Bücher（本たち）, die Städte（都市たち）</li>
+              </ul>
+            </article>
+
+            <article class="gender-card is-das">
+              <div class="gender-card-head">
+                <span class="gender-article">das</span>
+                <span class="gender-ratio">中性名詞（約20%）</span>
+              </div>
+              <ul class="gender-list">
+                <li><strong>縮小辞は100%中性：</strong><span class="gender-suffix">-chen, -lein</span>（<strong>das Mädchen</strong>＝少女, das Brötchen＝小型パン）</li>
+                <li><strong>動詞・形容詞の名詞化：</strong>das Essen（食事）, das Lernen（学習）, das Gute（良いこと）</li>
+                <li><strong>見分けやすい語尾：</strong><span class="gender-suffix">-ment, -um, -nis</span>（das Museum, das Dokument）</li>
+                <li><strong>色・金属・化学元素・ビール：</strong>das Blau（青）, das Gold（金）, <strong>das Bier</strong>（ビール）</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="callout-strip">
+            <strong>覚えるときの黄金ルール：</strong>
+            ドイツ語のすべての名詞は文中でも<strong>必ず最初を大文字</strong>で書きます。単語を覚えるときは「Tisch＝机」ではなく、色や音とセットで「<strong>der Tisch</strong>（青い机）」「<strong>die Sonne</strong>（赤い太陽）」「<strong>das Buch</strong>（緑の本）」のように<strong>冠詞ごと1つの単語として暗記する</strong>と、その後の格変化が一気に楽になります。
+          </div>
+        </div>
+
+        <!-- TAB 2: 4-Case Declension Simulator -->
+        <div class="grammar-panel" data-grammar-panel="cases" role="tabpanel" aria-labelledby="tab-cases" hidden>
+          <div class="card-surface">
+            <div class="sim-controls">
+              <div>
+                <h3 class="panel-subtitle" style="margin-bottom:4px;">4つの格変化シミュレーター（Kasus-Simulator）</h3>
+                <p id="case-type-desc" style="font-size:0.86rem; color:var(--ink-secondary); margin:0;"></p>
+              </div>
+              <div class="pill-group" id="case-type-buttons" role="group" aria-label="冠詞タイプ切替"></div>
+            </div>
+
+            <p style="font-size:0.82rem; color:var(--ink-muted); margin:0 0 10px;">
+              ▼ 表の行（1格〜4格）をクリックすると、下に対応する例文と日本語の助詞の対応が表示されます。
+            </p>
+
+            <div class="table-scroll">
+              <table class="grammar-table" aria-label="ドイツ語4格変化表">
+                <thead>
+                  <tr>
+                    <th>格（日本語の助詞との対応）</th>
+                    <th style="color:var(--gender-der);">男性 (der)</th>
+                    <th style="color:var(--gender-die);">女性 (die)</th>
+                    <th style="color:var(--gender-das);">中性 (das)</th>
+                    <th style="color:var(--gender-pl);">複数 (Pl.)</th>
+                  </tr>
+                </thead>
+                <tbody id="case-table-body"></tbody>
+              </table>
+            </div>
+
+            <div class="case-example-panel" id="case-example-panel" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Verb Conjugator & Word Order -->
+        <div class="grammar-panel" data-grammar-panel="verbs" role="tabpanel" aria-labelledby="tab-verbs" hidden>
+          <div class="verb-lab-grid">
+            <div class="card-surface">
+              <h3 class="panel-subtitle">重要動詞12選 活用ラボ</h3>
+              <p class="panel-hint">動詞を選ぶと全人称の現在変化を表示。各カードを押すと発音が聴けます。</p>
+              <div class="verb-selector" id="verb-selector" role="group" aria-label="動詞を選択"></div>
+              <div id="verb-display" aria-live="polite"></div>
+            </div>
+
+            <div class="card-surface">
+              <h3 class="panel-subtitle">ドイツ語語順の鉄則：V2 ＆ 枠構造</h3>
+              <p class="panel-hint">ドイツ語の文は「動詞の座る場所」が厳格に決まっています。5パターンを切り替えて確認しましょう。</p>
+              <div class="verb-selector" id="word-order-selector" role="group" aria-label="語順パターンを選択"></div>
+              <div id="word-order-display" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: Japanese Loanwords & English Cognates -->
+        <div class="grammar-panel" data-grammar-panel="cognates" role="tabpanel" aria-labelledby="tab-cognates" hidden>
+          <div style="margin-bottom:28px;">
+            <h3 class="panel-subtitle">実はもう知っている！日本語に定着したドイツ語 12選</h3>
+            <p class="panel-hint">明治以降の医学・登山・音楽・食文化を通じて、日本人はすでにたくさんのドイツ語を日常的に使っています。</p>
+            <div class="loanword-grid" id="loanword-grid"></div>
+          </div>
+
+          <div class="card-surface">
+            <h3 class="panel-subtitle">英語とドイツ語は「姉妹言語」（西ゲルマン語派）</h3>
+            <p class="panel-hint">中学レベルの英語を知っていれば、子音の法則（高地ドイツ語子音推移）でドイツ語単語の意味が面白いほど推測できます。</p>
+            <div class="table-scroll" style="margin-bottom:0;">
+              <table class="grammar-table" aria-label="英語とドイツ語の同根語比較">
+                <thead>
+                  <tr>
+                    <th>ドイツ語（クリックで再生）</th>
+                    <th>英語（同根語）</th>
+                    <th>日本語の意味</th>
+                    <th>対応のヒント</th>
+                  </tr>
+                </thead>
+                <tbody id="cognates-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: HisatorNotebook (PR · 広告)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="68"
+              height="68"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">ドイツ語の単語マップ・文法ノート・PDF教材・動画学習を、1つのワークスペースに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接ペン書き込み・Office / Markdown 編集・広告なしの集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携・317資格試験対策パネルを1つに統合したオールインワン学習＆仕事アプリ。名詞の性・格変化の整理や独検・Goethe-Zertifikat対策の知識ツリー構築に最適です。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体図ミニマップ</li>
+              <li>PDF ペン書込 / Office / Markdown</li>
+              <li>広告なし集中動画プレイヤー</li>
+              <li>3大AI連携 ＆ 317資格試験対策</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 3: 実践フレーズ帳 ＆ 基本単語フラッシュカード
+         ==================================================================== -->
+    <section class="section" id="phrases">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker">03 · Alltag &amp; Wortschatz</p>
+          <h2 class="section-title">すぐ使える実践フレーズ ＆ 基本単語帳<span class="de-accent">Alltag</span></h2>
+          <p class="section-lead">
+            ドイツのカフェ・鉄道・ホテル・街歩きですぐに口に出せる厳選30フレーズと、名詞の性を色分けした基本36語フラッシュカード。ヘッダー右上の速度ボタンで<strong>0.7倍速（ゆっくり）</strong>にも切り替えられます。
+          </p>
+        </header>
+
+        <!-- Phrasebook -->
+        <div class="filter-toolbar">
+          <div class="pill-group" id="phrase-filter-pills" role="group" aria-label="フレーズのシーン絞り込み">
+            <button type="button" class="pill-btn is-active" data-phrase-cat="all">すべて (30)</button>
+            <button type="button" class="pill-btn" data-phrase-cat="greet">あいさつ・基本</button>
+            <button type="button" class="pill-btn" data-phrase-cat="cafe">カフェ・レストラン</button>
+            <button type="button" class="pill-btn" data-phrase-cat="rail">鉄道・移動</button>
+            <button type="button" class="pill-btn" data-phrase-cat="shop">買い物・ホテル</button>
+            <button type="button" class="pill-btn" data-phrase-cat="help">困ったとき</button>
+            <button type="button" class="pill-btn" data-phrase-cat="social">交流・褒める</button>
+          </div>
+          <label class="sr-only" for="phrase-search">フレーズを検索</label>
+          <input
+            type="search"
+            id="phrase-search"
+            class="search-input"
+            placeholder="キーワード検索（例：会計、電車、Bitte）"
+          />
+        </div>
+
+        <div class="phrase-grid" id="phrase-grid"></div>
+
+        <!-- Vocabulary Flashcards -->
+        <div class="vocab-header-bar">
+          <div>
+            <h3 class="panel-subtitle" style="margin-bottom:4px;">性（der / die / das）色分け基本単語カード 36選</h3>
+            <p style="font-size:0.84rem; color:var(--ink-muted); margin:0;">カードの意味部分をタップしてセルフチェック。習得状況はブラウザに自動保存されます。</p>
+          </div>
+
+          <div class="mastery-widget" aria-live="polite">
+            <strong id="vocab-mastery-count">0 / 36 語習得</strong>
+            <div class="mastery-bar-track">
+              <div class="mastery-bar-fill" id="vocab-mastery-fill" style="width:0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="pill-group" id="vocab-filter-pills" role="group" aria-label="単語カテゴリー絞り込み">
+            <button type="button" class="pill-btn is-active" data-vocab-cat="all">すべて (36)</button>
+            <button type="button" class="pill-btn" data-vocab-cat="noun">基本名詞</button>
+            <button type="button" class="pill-btn" data-vocab-cat="verb">基本動詞</button>
+            <button type="button" class="pill-btn" data-vocab-cat="adj">形容詞</button>
+            <button type="button" class="pill-btn" data-vocab-cat="food">旅と食</button>
+            <button type="button" class="pill-btn" data-vocab-cat="city">街と文化</button>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-secondary btn-sm" id="vocab-reveal-all">すべての意味を表示</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="vocab-reset-btn">記録リセット</button>
+          </div>
+        </div>
+
+        <div class="vocab-grid" id="vocab-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: ドイツの文化・暮らし・習慣ガイド
+         ==================================================================== -->
+    <section class="section section-alt" id="culture">
+      <div class="container">
+        <div class="editorial-banner-grid">
+          <header class="section-header" style="margin-bottom:0;">
+            <p class="section-kicker">04 · Deutsche Kultur &amp; Alltag</p>
+            <h2 class="section-title">ドイツの文化・暮らし・習慣<span class="de-accent">Kultur</span></h2>
+            <p class="section-lead">
+              言葉を深く理解するいちばんの近道は、その国の暮らしを知ること。3,000種を超えるパン文化とビール純粋令、日曜日の静寂法、改札のない鉄道、クリスマスマーケット、バウハウスやクラシック音楽、仕事後の自由時間「Feierabend」まで、日本人が知っておくと旅も学習も何倍も楽しくなる8つの視点で解説します。
+            </p>
+          </header>
+
+          <figure class="editorial-photo-frame" style="margin:0;">
+            <img
+              src="./assets/culture-german-life.jpg"
+              width="1376"
+              height="768"
+              alt="ドイツのサワードウパン、プレッツェル、バウハウス風ティーポット、クラシック音楽の楽譜"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="pill-group" id="culture-filter-pills" role="group" aria-label="文化テーマ絞り込み">
+            <button type="button" class="pill-btn is-active" data-culture-cat="all">全8テーマ</button>
+            <button type="button" class="pill-btn" data-culture-cat="food">食文化</button>
+            <button type="button" class="pill-btn" data-culture-cat="life">生活・交通</button>
+            <button type="button" class="pill-btn" data-culture-cat="season">四季の祭り</button>
+            <button type="button" class="pill-btn" data-culture-cat="arts">芸術・思想</button>
+            <button type="button" class="pill-btn" data-culture-cat="society">仕事・職人</button>
+            <button type="button" class="pill-btn" data-culture-cat="history">歴史・地域性</button>
+          </div>
+        </div>
+
+        <div class="culture-grid" id="culture-grid"></div>
+
+        <!-- Japan vs Germany Comparison -->
+        <div class="compare-box">
+          <h3 class="panel-subtitle" style="margin-bottom:6px;">ひと目でわかる「日本とドイツ」暮らしの比較</h3>
+          <p class="panel-hint" style="margin-bottom:16px;">勤勉さや職人文化など似たところも多い日独ですが、生活のリズムやコミュニケーションには鮮やかな違いがあります。</p>
+          <div class="table-scroll" style="margin-bottom:0;">
+            <table class="compare-table" aria-label="日本とドイツの文化比較表">
+              <thead>
+                <tr>
+                  <th style="width:20%;">比較テーマ</th>
+                  <th style="width:38%;">日本（Japan）</th>
+                  <th style="width:42%;">ドイツ（Deutschland）</th>
+                </tr>
+              </thead>
+              <tbody id="compare-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: ドイツ主要12都市＆インタラクティブ地図ガイド
+         ==================================================================== -->
+    <section class="section" id="cities">
+      <div class="container">
+        <div class="editorial-banner-grid">
+          <header class="section-header" style="margin-bottom:0;">
+            <p class="section-kicker">05 · Städte-Atlas Deutschland</p>
+            <h2 class="section-title">地図で巡るドイツ主要12都市<span class="de-accent">Städte</span></h2>
+            <p class="section-lead">
+              16の連邦州からなるドイツは、北のハンザ港町から東のバロック＆音楽の都、西のライン川大聖堂、南のアルプス＆中世街道まで、都市ごとにまるで別の国のように個性豊かです。地図上のピンまたは都市名をクリックして、見どころ・ご当地グルメ・地元の挨拶を探索しましょう。
+            </p>
+          </header>
+
+          <figure class="editorial-photo-frame" style="margin:0;">
+            <img
+              src="./assets/travel-german-cities.jpg"
+              width="1376"
+              height="768"
+              alt="ライン川渓谷のブドウ畑と丘の上の古城、中世の町並み"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
+
+        <div class="filter-toolbar">
+          <div class="pill-group" id="city-region-pills" role="group" aria-label="地域で絞り込み">
+            <button type="button" class="pill-btn is-active" data-region="all">全12都市</button>
+            <button type="button" class="pill-btn" data-region="nord">北部（Nord）</button>
+            <button type="button" class="pill-btn" data-region="ost">東部（Ost）</button>
+            <button type="button" class="pill-btn" data-region="west">西部（West）</button>
+            <button type="button" class="pill-btn" data-region="sued">南部（Süd）</button>
+          </div>
+        </div>
+
+        <div class="cities-layout">
+          <!-- Interactive SVG Map of Germany -->
+          <div class="map-card">
+            <div class="map-header">
+              <h3 class="panel-subtitle" style="margin:0; font-size:1.05rem;">ドイツ主要都市マップ</h3>
+              <span style="font-size:0.78rem; color:var(--ink-muted);">ピンをクリックして詳細を表示</span>
+            </div>
+
+            <div class="germany-svg-wrap">
+              <svg
+                class="germany-map-svg"
+                viewBox="0 0 460 560"
+                role="img"
+                aria-label="ドイツ主要12都市のインタラクティブ地図"
+              >
+                <!-- Sea labels -->
+                <text x="92" y="64" class="map-sea-label">北海 (Nordsee)</text>
+                <text x="275" y="42" class="map-sea-label">バルト海 (Ostsee)</text>
+
+                <!-- Neighboring countries -->
+                <text x="172" y="28" class="map-neighbor-label">デンマーク</text>
+                <text x="14" y="205" class="map-neighbor-label">オランダ</text>
+                <text x="12" y="330" class="map-neighbor-label">ベルギー</text>
+                <text x="26" y="446" class="map-neighbor-label">フランス</text>
+                <text x="116" y="544" class="map-neighbor-label">スイス</text>
+                <text x="292" y="538" class="map-neighbor-label">オーストリア</text>
+                <text x="372" y="370" class="map-neighbor-label">チェコ</text>
+                <text x="406" y="185" class="map-neighbor-label">ポーランド</text>
+
+                <!-- Geographically accurate Germany outline -->
+                <path
+                  class="map-country-shape"
+                  d="M 162 49
+                     L 208 49
+                     L 220 74
+                     L 252 77
+                     L 262 94
+                     L 304 82
+                     L 352 68
+                     L 378 106
+                     L 382 146
+                     L 395 194
+                     L 399 238
+                     L 408 271
+                     L 365 304
+                     L 299 329
+                     L 322 368
+                     L 360 437
+                     L 334 470
+                     L 336 502
+                     L 302 495
+                     L 257 510
+                     L 223 516
+                     L 196 498
+                     L 124 497
+                     L 132 452
+                     L 147 409
+                     L 106 396
+                     L 78 385
+                     L 68 340
+                     L 59 286
+                     L 74 234
+                     L 101 206
+                     L 108 139
+                     L 148 132
+                     L 166 111
+                     L 170 77
+                     Z"
+                />
+
+                <!-- Major Rivers: Rhein, Elbe, Donau -->
+                <path
+                  class="map-river"
+                  d="M 196 498 C 165 500, 140 500, 124 497 C 134 452, 145 420, 148 392 C 150 364, 142 346, 120 322 C 106 306, 99 290, 88 262 L 74 234"
+                />
+                <path
+                  class="map-river"
+                  d="M 372 298 C 358 283, 336 258, 302 232 C 276 212, 252 172, 215 129 L 166 111"
+                />
+                <path
+                  class="map-river"
+                  d="M 158 466 C 194 454, 224 438, 260 422 C 296 406, 326 416, 360 437"
+                />
+
+                <!-- River Labels -->
+                <text x="135" y="476" class="map-sea-label" style="font-size:9px;">ライン川</text>
+                <text x="255" y="198" class="map-sea-label" style="font-size:9px;">エルベ川</text>
+                <text x="286" y="432" class="map-sea-label" style="font-size:9px;">ドナウ川</text>
+
+                <!-- Interactive City Pins Layer -->
+                <g id="germany-map-pins"></g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- City Selector & Dossier -->
+          <div>
+            <div class="city-selector-grid" id="city-selector-grid" role="group" aria-label="都市を選択"></div>
+            <article class="city-dossier" id="city-dossier" aria-live="polite"></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: ドイツ語＆ドイツ文化 総合チャレンジクイズ
+         ==================================================================== -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <header class="section-header" style="margin-left:auto; margin-right:auto; text-align:center;">
+          <p class="section-kicker" style="justify-content:center;">06 · Deutsch-Quiz</p>
+          <h2 class="section-title">ドイツ語 ＆ ドイツ文化 総合クイズ<span class="de-accent">Quiz</span></h2>
+          <p class="section-lead">
+            学んだ発音・名詞の性・格変化・語順・ドイツの文化や主要都市の知識を4択クイズで腕試し！全問に詳しい解説と音声付きです。
+          </p>
+        </header>
+
+        <div class="quiz-shell">
+          <div class="quiz-top-bar">
+            <div class="pill-group" id="quiz-mode-pills" role="group" aria-label="クイズ出題モード">
+              <button type="button" class="pill-btn is-active" data-quiz-mode="all">総合10問</button>
+              <button type="button" class="pill-btn" data-quiz-mode="vocab">発音・単語</button>
+              <button type="button" class="pill-btn" data-quiz-mode="grammar">文法・表現</button>
+              <button type="button" class="pill-btn" data-quiz-mode="culture">文化・都市</button>
+            </div>
+            <strong id="quiz-score-badge" style="font-size:0.9rem; color:var(--accent-navy);">スコア：0 / 10</strong>
+          </div>
+
+          <div class="quiz-progress-track" aria-hidden="true">
+            <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:0%;"></div>
+          </div>
+
+          <div id="quiz-stage" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: Compact HisatorNotebook Footer Pre-Banner (PR · 広告)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-banner sponsor-banner-compact">
+          <div class="sponsor-logo-wrap">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="52"
+              height="52"
+              alt="HisatorNotebook 公式アイコン"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">LEARNING WORKSPACE FOR GERMAN &amp; TRAVEL</p>
+            <h2 class="sponsor-title" style="font-size:1.06rem;">覚えたドイツ語と旅行計画を、自分だけのマインドマップ辞典に育てよう。</h2>
+            <p class="sponsor-desc" style="margin-bottom:0;">
+              <strong>HisatorNotebook</strong>（Windows / Android）なら、階層マインドマップ・PDF直接書き込み・広告なし動画学習・3大AI連携＆317資格試験対策が1つのアプリで完結。
+            </p>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary btn-sm"
+              id="ad-bottom-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              hisator-notebook.com へ ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER & LIVE VISITOR COUNTER PANEL
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand-title">ドイツ語＆ドイツ文化アトラス（Deutsch Atlas）</h2>
+          <p class="footer-desc">
+            日本人がドイツ語を「暗記の壁」ではなく「論理的な言葉と豊かな文化への扉」として楽しく学べるオープン学習サイト。ビルド不要の純粋な HTML / CSS / JavaScript で構成し、GitHub Pages で公開しています。
+          </p>
+          <p class="footer-sources">
+            参考資料：Duden（ドイツ語標準正書法辞典）／ Goethe-Institut 学習ガイドライン ／ ドイツ観光局（DZT）主要都市・文化データ ／ UNESCO 無形文化遺産・世界遺産データベース
+          </p>
+        </div>
+
+        <!-- Live Visitor Counter Panel -->
+        <section class="vc-panel" id="visitor-counter" aria-label="来客数カウンター">
+          <div class="vc-panel-head">
+            <h3 class="vc-panel-title">来客数カウンター</h3>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計データを読み込み中...</span>
+            </span>
+          </div>
+          <div class="vc-metrics">
+            <div class="vc-metric">
+              <span class="vc-metric-label">累計来客数</span>
+              <span class="vc-metric-val" id="footer-visitor-count">---</span>
+            </div>
+            <div class="vc-metric">
+              <span class="vc-metric-label">本日の来客数 (JST)</span>
+              <span class="vc-metric-val" id="today-visitor-count">---</span>
+            </div>
+            <div class="vc-metric">
+              <span class="vc-metric-label">あなたの訪問回数</span>
+              <span class="vc-metric-val" id="personal-visit-count">1</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ドイツ語＆ドイツ文化アトラス（Deutsch Atlas）</span>
+        <span>
+          PR：<a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook（hisator-notebook.com）</a>
+          ・
+          <a href="https://github.com/PG-Darksan/german-atlas" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast for speech / study notifications -->
+  <div class="toast-msg" id="toast-msg" role="status" aria-live="polite"></div>
+
+  <!-- Scripts (deferred in dependency order) -->
+  <script src="./data-language.js" defer></script>
+  <script src="./data-culture.js" defer></script>
+  <script src="./counter.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
