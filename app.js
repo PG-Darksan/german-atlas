@@ -1188,16 +1188,16 @@
       if (progressFill) progressFill.style.width = "100%";
       const ratio = questions.length ? score / questions.length : 0;
       let rank = "A1 入門トラベラー（Anfänger）";
-      let comment = "素晴らしいスタートです！上の発音ボードや文法ラボを見ながら、もう一度挑戦してみましょう。";
+      let comment = "まずは発音ボードと文法ラボを見直して再挑戦";
       if (ratio >= 0.9) {
         rank = "C1 ドイツ語マイスター（Meisterklasse）";
-        comment = "圧倒的な正解率！言語のルールもドイツ文化・都市の知識もプロ顔負けです（Ausgezeichnet!）。";
+        comment = "高い正解率。言語ルールもドイツ文化・都市の知識も十分（Ausgezeichnet!）";
       } else if (ratio >= 0.7) {
         rank = "B1 欧州旅の達人（Fortgeschritten）";
-        comment = "とても優秀です！ドイツ旅行でも現地の人との会話や街歩きを存分に楽しめます（Sehr gut!）。";
+        comment = "優秀。ドイツ旅行での会話や街歩きに十分対応できる（Sehr gut!）";
       } else if (ratio >= 0.5) {
         rank = "A2 ステップアップ学習者（Aufsteiger）";
-        comment = "基礎がしっかり身についてきています！格変化や都市ガイドをおさらいすると一気に伸びます。";
+        comment = "基礎は身についている。格変化や都市ガイドを復習するとさらに伸びる";
       }
 
       stage.innerHTML = `

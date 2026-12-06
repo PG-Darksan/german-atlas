@@ -14,7 +14,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "フェルンヴェー",
       ipa: "[ˈfɛʁnveː]",
       meaning: "遠くへ旅立ちたい切ない憧れ（ホームシックの反対）",
-      note: "Fern（遠い）＋ Weh（痛み・切なさ）。Heimweh（ホームシック）の対義語として生まれた、ドイツ語らしい美しい複合語です。"
+      note: "Fern（遠い）＋ Weh（痛み・切なさ）。Heimweh（ホームシック）の対義語として生まれた美しい複合語"
     },
     {
       article: "der",
@@ -22,7 +22,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "ファイアーアーベント",
       ipa: "[ˈfaɪ̯ɐˌʔaːbn̩t]",
       meaning: "仕事終わりの自由な夕方・退勤後の開放感",
-      note: "Feier（祝祭・休息）＋ Abend（夕方）。退勤時の挨拶「Schönen Feierabend!（よいアフターファイブを！）」はドイツの日常の定番です。"
+      note: "Feier（祝祭・休息）＋ Abend（夕方）。退勤時の挨拶「Schönen Feierabend!（よいアフターファイブを）」は日常の定番"
     },
     {
       article: "die",
@@ -30,7 +30,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "ゲミュートリヒカイト",
       ipa: "[ɡəˈmyːtlɪçkaɪ̯t]",
       meaning: "居心地のよさ・ほっとくつろげる温かな雰囲気",
-      note: "カフェや暖炉のある部屋、ビアガーデンで仲間と過ごす穏やかな心地よさを表す、ドイツ文化を象徴するキーワードです。"
+      note: "カフェや暖炉のある部屋、ビアガーデンで仲間と過ごす穏やかな心地よさを表す、ドイツ文化を象徴するキーワード"
     },
     {
       article: "die",
@@ -38,7 +38,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "フォアフロイデ",
       ipa: "[ˈfoːɐ̯ˌfʁɔɪ̯də]",
       meaning: "これから起こる良いことを心待ちにするワクワク感",
-      note: "「Vorfreude ist die schönste Freude（待ちわびる喜びこそ最高の喜び）」ということわざがあるほど大切にされる感情です。"
+      note: "「Vorfreude ist die schönste Freude（待ちわびる喜びこそ最高の喜び）」ということわざがあるほど大切にされる感情"
     },
     {
       article: "der",
@@ -46,7 +46,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "オアヴルム",
       ipa: "[ˈoːɐ̯vʊʁm]",
       meaning: "耳から離れないメロディ（直訳：耳の虫）",
-      note: "Ohr（耳）＋ Wurm（虫）。英語の earworm の語源になったドイツ語で、つい口ずさんでしまう曲を指します。"
+      note: "Ohr（耳）＋ Wurm（虫）。英語の earworm の語源になったドイツ語で、つい口ずさんでしまう曲を指す"
     },
     {
       article: "der",
@@ -54,7 +54,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "ツァイトガイスト",
       ipa: "[ˈtsaɪ̯tɡaɪ̯st]",
       meaning: "時代精神（その時代特有の空気・思想傾向）",
-      note: "Zeit（時間・時代）＋ Geist（精神）。哲学や文化論で世界中の言語にそのまま取り入れられたドイツ語です。"
+      note: "Zeit（時間・時代）＋ Geist（精神）。哲学や文化論で世界中の言語にそのまま取り入れられたドイツ語"
     },
     {
       article: "die",
@@ -62,7 +62,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "ヴァンダールスト",
       ipa: "[ˈvandɐlʊst]",
       meaning: "旅に出たい・歩き回りたい強い衝動",
-      note: "wandern（ハイキングする・放浪する）＋ Lust（欲求・楽しみ）。ドイツの森林散策文化やロマン主義と深く結びついています。"
+      note: "wandern（ハイキングする・放浪する）＋ Lust（欲求・楽しみ）。ドイツの森林散策文化やロマン主義と深く結びつく"
     },
     {
       article: "die",
@@ -70,7 +70,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "ハイマート",
       ipa: "[ˈhaɪ̯maːt]",
       meaning: "心のふるさと・自分が帰属できる居場所",
-      note: "単なる出生地ではなく、匂い・言葉・風景・人とのつながりを含めた「心が安らぐ故郷」を意味します。"
+      note: "単なる出生地ではなく、匂い・言葉・風景・人とのつながりを含めた「心が安らぐ故郷」を意味する"
     },
     {
       article: "das",
@@ -78,7 +78,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "フィンガーシュピッツェンゲフュール",
       ipa: "[ˈfɪŋɐʃpɪtsn̩ɡəˌfyːl]",
       meaning: "繊細な気配り・絶妙なさじ加減（直訳：指先の感覚）",
-      note: "ドイツ語が得意とする長い複合語の好例。微妙な空気を読み取って適切に対処する感覚を表します。"
+      note: "ドイツ語が得意とする長い複合語の好例。微妙な空気を読み取って適切に対処する感覚を表す"
     },
     {
       article: "die",
@@ -86,7 +86,7 @@ window.DEUTSCH_LANG_DATA = {
       kana: "ヴァルトアインザームカイト",
       ipa: "[ˈvaltʔaɪ̯nzaːmkaɪ̯t]",
       meaning: "深い森の中に一人でいるときの静謐な孤独感",
-      note: "ドイツ・ロマン派の文学で愛された言葉。寂しさよりも、自然の中で心が澄み渡る穏やかな感覚を帯びています。"
+      note: "ドイツ・ロマン派の文学で愛された言葉。寂しさより、自然の中で心が澄み渡る穏やかな感覚を帯びる"
     }
   ],
 
@@ -94,36 +94,36 @@ window.DEUTSCH_LANG_DATA = {
      2. ドイツ語アルファベット 30文字（A–Z + Ä, Ö, Ü, ß）
      ------------------------------------------------------------------------ */
   alphabet: [
-    { glyph: "A a", name: "アー", ipa: "[aː]", special: false, exArt: "der", exWord: "Apfel", exKana: "アプフェル", exJp: "りんご", tip: "日本語の「ア」より少し大きく口を開けてはっきり発音します。長母音は「アー」、短母音は「ア」。" },
-    { glyph: "B b", name: "ベー", ipa: "[beː]", special: false, exArt: "das", exWord: "Brot", exKana: "ブロート", exJp: "パン", tip: "語頭・語中では「ブ」ですが、語末や音節末では無声化して「プ」の音になります（例：ab [アップ]）。" },
-    { glyph: "C c", name: "ツェー", ipa: "[tseː]", special: false, exArt: "das", exWord: "Café", exKana: "カフェ", exJp: "カフェ", tip: "単独では外来語に多く、ドイツ語本来の語では ch / ck / sch の組み合わせで頻出します。" },
-    { glyph: "D d", name: "デー", ipa: "[deː]", special: false, exArt: "das", exWord: "Dorf", exKana: "ドルフ", exJp: "村", tip: "語末・音節末では無声化して「ト」と発音します（例：Hund [フント]＝犬、Kind [キント]＝子ども）。" },
-    { glyph: "E e", name: "エー", ipa: "[eː]", special: false, exArt: "die", exWord: "Erde", exKana: "エアデ", exJp: "地球・大地", tip: "語末の -e は力を抜いた曖昧母音 [ə]（例：Danke [ダンケ]）。アクセントがあるときははっきり「エ／エー」。" },
-    { glyph: "F f", name: "エフ", ipa: "[ɛf]", special: false, exArt: "der", exWord: "Freund", exKana: "フロイント", exJp: "友人", tip: "上の歯で下唇を軽く噛んで息を押し出す [f] の音。日本語の「フ」より摩擦を強くします。" },
-    { glyph: "G g", name: "ゲー", ipa: "[ɡeː]", special: false, exArt: "der", exWord: "Garten", exKana: "ガルテン", exJp: "庭", tip: "基本は「グ」ですが、語末では「ク」（Tag [ターク]）、語末の -ig は標準発音で「イヒ」（wichtig [ヴィヒティヒ]）になります。" },
-    { glyph: "H h", name: "ハー", ipa: "[haː]", special: false, exArt: "das", exWord: "Haus", exKana: "ハウス", exJp: "家", tip: "語頭では息を吐く「ハ」ですが、母音の後ろの h は発音せず直前の母音を長く伸ばします（例：fahren [ファーレン]）。" },
-    { glyph: "I i", name: "イー", ipa: "[iː]", special: false, exArt: "die", exWord: "Insel", exKana: "インゼル", exJp: "島", tip: "日本語の「イ」に近い音。ie と書くと常に長い「イー」（例：Liebe [リーベ]＝愛）になります。" },
-    { glyph: "J j", name: "ヨット", ipa: "[jɔt]", special: false, exArt: "das", exWord: "Jahr", exKana: "ヤーア", exJp: "年", tip: "英語の「ジェイ」ではなく日本語の「ヤ行 [j]」！Ja（ヤー＝はい）、Japan（ヤーパン＝日本）に注意。" },
-    { glyph: "K k", name: "カー", ipa: "[kaː]", special: false, exArt: "der", exWord: "Kaffee", exKana: "カフェ", exJp: "コーヒー", tip: "息をしっかり伴う明瞭な「ク」。Kultur（クルトゥーア＝文化）のように力強く発音します。" },
-    { glyph: "L l", name: "エル", ipa: "[ɛl]", special: false, exArt: "das", exWord: "Licht", exKana: "リヒﾄ", exJp: "光", tip: "舌先を上の前歯の裏の歯茎に軽くつけて発音します。英語ほどこもらないクリアな L です。" },
-    { glyph: "M m", name: "エム", ipa: "[ɛm]", special: false, exArt: "die", exWord: "Musik", exKana: "ムジーク", exJp: "音楽", tip: "上下の唇をしっかり閉じて鼻に抜く音。日本語のマ行とほぼ同じ感覚で発音できます。" },
-    { glyph: "N n", name: "エン", ipa: "[ɛn]", special: false, exArt: "die", exWord: "Nacht", exKana: "ナハト", exJp: "夜", tip: "舌先を上の歯茎につけて鼻に抜く音。ng は「ング」ではなく鼻濁音 [ŋ]（例：lang [ラングではなくラン]）。" },
-    { glyph: "O o", name: "オー", ipa: "[oː]", special: false, exArt: "der", exWord: "Ort", exKana: "オルト", exJp: "場所", tip: "日本語の「オ」より唇を丸く前に突き出して発音すると、ドイツ語らしい響きになります。" },
-    { glyph: "P p", name: "ペー", ipa: "[peː]", special: false, exArt: "der", exWord: "Platz", exKana: "プラッツ", exJp: "広場・席", tip: "唇を閉じてから息を弾くように発音。pf は「プフ」を素早くひと息で（例：Apfel, Pferd）。" },
-    { glyph: "Q q", name: "クー", ipa: "[kuː]", special: false, exArt: "die", exWord: "Quelle", exKana: "クヴェレ", exJp: "泉・情報源", tip: "必ず qu のペアで使われ、「クヴ [kv]」と発音します（例：Qualität [クヴァリテート]）。" },
-    { glyph: "R r", name: "エア", ipa: "[ɛʁ]", special: false, exArt: "die", exWord: "Reise", exKana: "ライゼ", exJp: "旅", tip: "語頭・母音前では喉の奥（口蓋垂）を軽く震わせる音。語末や母音の後ろでは「ア」に近い母音化します（例：Bier [ビーア]）。" },
-    { glyph: "S s", name: "エス", ipa: "[ɛs]", special: false, exArt: "die", exWord: "Sonne", exKana: "ゾネ", exJp: "太陽", tip: "母音の前の単独 s は濁って「ザ行 [z]」（Sonne [ゾネ]）。ss / ß / 語末の s は濁らない「ス [s]」です。" },
-    { glyph: "T t", name: "テー", ipa: "[teː]", special: false, exArt: "der", exWord: "Tag", exKana: "ターク", exJp: "日・昼", tip: "英語の t と同じく息を伴う明瞭な音。-tion は「ツィオーン」（Station [シュタツィオーン]）と読みます。" },
-    { glyph: "U u", name: "ウー", ipa: "[uː]", special: false, exArt: "die", exWord: "Uhr", exKana: "ウーア", exJp: "時計・〜時", tip: "日本語の「ウ」と違い、口笛を吹くように唇をしっかり丸めて前に突き出します。" },
-    { glyph: "V v", name: "ファウ", ipa: "[faʊ̯]", special: false, exArt: "der", exWord: "Vater", exKana: "ファーター", exJp: "父", tip: "最重要トラップ！ドイツ語本来の語では「ヴ」ではなく「フ [f]」（Vater [ファーター], vier [フィーア]）。外来語のみ「ヴ」（Vase）。" },
-    { glyph: "W w", name: "ヴェー", ipa: "[veː]", special: false, exArt: "das", exWord: "Wasser", exKana: "ヴァッサー", exJp: "水", tip: "英語の W ではなく「ヴ [v]」！上の歯で下唇を軽く噛んで声を震わせます（例：Wien [ヴィーン], Wein [ヴァイン]）。" },
-    { glyph: "X x", name: "イクス", ipa: "[ɪks]", special: false, exArt: "das", exWord: "Taxi", exKana: "タクシ", exJp: "タクシー", tip: "常に「クス [ks]」の音で発音されます。使用頻度は高くありません。" },
-    { glyph: "Y y", name: "ユプスィロン", ipa: "[ˈʏpsilɔn]", special: false, exArt: "das", exWord: "System", exKana: "ズュステーム", exJp: "システム", tip: "ギリシャ語由来の語では Ü と同じ「ユ [y/ʏ]」の音。英語由来の語では「イ」や「ヤ」になります。" },
-    { glyph: "Z z", name: "ツェット", ipa: "[tsɛt]", special: false, exArt: "der", exWord: "Zug", exKana: "ツーク", exJp: "列車", tip: "英語の「ズ」ではなく常に「ツ [ts]」！Zeit（ツァイト＝時間）、zwei（ツヴァイ＝2）、Zug（ツーク＝列車）。" },
-    { glyph: "Ä ä", name: "アー・ウムラウト", ipa: "[ɛː]", special: true, exArt: "der", exWord: "Bäcker", exKana: "ベッカー", exJp: "パン屋", tip: "A に点々（ウムラウト）がついた文字。基本は日本語の「エ／エー」とほぼ同じ音です。入力できないときは ae で代用可能。" },
-    { glyph: "Ö ö", name: "オー・ウムラウト", ipa: "[øː]", special: true, exArt: "die", exWord: "Öffnung", exKana: "エフヌング", exJp: "開くこと・開店", tip: "コツは「オ」の口（唇を丸く突き出した形）をキープしたまま「エ」と言うこと！Köln（ケルン）、schön（シェーン＝美しい）。代用綴りは oe。" },
-    { glyph: "Ü ü", name: "ウー・ウムラウト", ipa: "[yː]", special: true, exArt: "die", exWord: "Übung", exKana: "ユーブング", exJp: "練習", tip: "コツは「ウ」の口（口笛の形）をキープしたまま「イ」と言うこと！München（ミュンヘン）、Tür（テュア＝ドア）。代用綴りは ue。" },
-    { glyph: "ß", name: "エスツェット", ipa: "[ɛsˈtsɛt]", special: true, exArt: "die", exWord: "Straße", exKana: "シュトラーセ", exJp: "通り・道", tip: "B ではありません！長い母音や二重母音の後ろに置かれる、濁らない「ス [s]」です（例：Straße, groß [グロース], heiß [ハイス]）。代用綴りは ss。" }
+    { glyph: "A a", name: "アー", ipa: "[aː]", special: false, exArt: "der", exWord: "Apfel", exKana: "アプフェル", exJp: "りんご", tip: "日本語の「ア」より少し大きく口を開けてはっきり発音する。長母音は「アー」、短母音は「ア」" },
+    { glyph: "B b", name: "ベー", ipa: "[beː]", special: false, exArt: "das", exWord: "Brot", exKana: "ブロート", exJp: "パン", tip: "語頭・語中では「ブ」ですが、語末や音節末では無声化して「プ」の音になります（例：ab [アップ]）" },
+    { glyph: "C c", name: "ツェー", ipa: "[tseː]", special: false, exArt: "das", exWord: "Café", exKana: "カフェ", exJp: "カフェ", tip: "単独では外来語に多く、ドイツ語本来の語では ch / ck / sch の組み合わせで頻出する" },
+    { glyph: "D d", name: "デー", ipa: "[deː]", special: false, exArt: "das", exWord: "Dorf", exKana: "ドルフ", exJp: "村", tip: "語末・音節末では無声化して「ト」と発音します（例：Hund [フント]＝犬、Kind [キント]＝子ども）" },
+    { glyph: "E e", name: "エー", ipa: "[eː]", special: false, exArt: "die", exWord: "Erde", exKana: "エアデ", exJp: "地球・大地", tip: "語末の -e は力を抜いた曖昧母音 [ə]（例：Danke [ダンケ]）。アクセントがあるときははっきり「エ／エー」" },
+    { glyph: "F f", name: "エフ", ipa: "[ɛf]", special: false, exArt: "der", exWord: "Freund", exKana: "フロイント", exJp: "友人", tip: "上の歯で下唇を軽く噛んで息を押し出す [f] の音。日本語の「フ」より摩擦を強くする" },
+    { glyph: "G g", name: "ゲー", ipa: "[ɡeː]", special: false, exArt: "der", exWord: "Garten", exKana: "ガルテン", exJp: "庭", tip: "基本は「グ」ですが、語末では「ク」（Tag [ターク]）、語末の -ig は標準発音で「イヒ」（wichtig [ヴィヒティヒ]）になります" },
+    { glyph: "H h", name: "ハー", ipa: "[haː]", special: false, exArt: "das", exWord: "Haus", exKana: "ハウス", exJp: "家", tip: "語頭では息を吐く「ハ」。母音の後ろの h は発音せず直前の母音を長く伸ばす（例：fahren [ファーレン]）" },
+    { glyph: "I i", name: "イー", ipa: "[iː]", special: false, exArt: "die", exWord: "Insel", exKana: "インゼル", exJp: "島", tip: "日本語の「イ」に近い音。ie と書くと常に長い「イー」（例：Liebe [リーベ]＝愛）になります" },
+    { glyph: "J j", name: "ヨット", ipa: "[jɔt]", special: false, exArt: "das", exWord: "Jahr", exKana: "ヤーア", exJp: "年", tip: "英語の「ジェイ」ではなく日本語の「ヤ行 [j]」。Ja（ヤー＝はい）、Japan（ヤーパン＝日本）に注意" },
+    { glyph: "K k", name: "カー", ipa: "[kaː]", special: false, exArt: "der", exWord: "Kaffee", exKana: "カフェ", exJp: "コーヒー", tip: "息をしっかり伴う明瞭な「ク」。Kultur（クルトゥーア＝文化）のように力強く発音する" },
+    { glyph: "L l", name: "エル", ipa: "[ɛl]", special: false, exArt: "das", exWord: "Licht", exKana: "リヒﾄ", exJp: "光", tip: "舌先を上の前歯の裏の歯茎に軽くつけて発音する。英語ほどこもらないクリアな L" },
+    { glyph: "M m", name: "エム", ipa: "[ɛm]", special: false, exArt: "die", exWord: "Musik", exKana: "ムジーク", exJp: "音楽", tip: "上下の唇をしっかり閉じて鼻に抜く音。日本語のマ行とほぼ同じ感覚で発音できる" },
+    { glyph: "N n", name: "エン", ipa: "[ɛn]", special: false, exArt: "die", exWord: "Nacht", exKana: "ナハト", exJp: "夜", tip: "舌先を上の歯茎につけて鼻に抜く音。ng は「ング」ではなく鼻濁音 [ŋ]（例：lang [ラングではなくラン]）" },
+    { glyph: "O o", name: "オー", ipa: "[oː]", special: false, exArt: "der", exWord: "Ort", exKana: "オルト", exJp: "場所", tip: "日本語の「オ」より唇を丸く前に突き出して発音すると、ドイツ語らしい響きになる" },
+    { glyph: "P p", name: "ペー", ipa: "[peː]", special: false, exArt: "der", exWord: "Platz", exKana: "プラッツ", exJp: "広場・席", tip: "唇を閉じてから息を弾くように発音。pf は「プフ」を素早くひと息で（例：Apfel, Pferd）" },
+    { glyph: "Q q", name: "クー", ipa: "[kuː]", special: false, exArt: "die", exWord: "Quelle", exKana: "クヴェレ", exJp: "泉・情報源", tip: "必ず qu のペアで使われ、「クヴ [kv]」と発音します（例：Qualität [クヴァリテート]）" },
+    { glyph: "R r", name: "エア", ipa: "[ɛʁ]", special: false, exArt: "die", exWord: "Reise", exKana: "ライゼ", exJp: "旅", tip: "語頭・母音前では喉の奥（口蓋垂）を軽く震わせる音。語末や母音の後ろでは「ア」に近い母音化（例：Bier [ビーア]）" },
+    { glyph: "S s", name: "エス", ipa: "[ɛs]", special: false, exArt: "die", exWord: "Sonne", exKana: "ゾネ", exJp: "太陽", tip: "母音の前の単独 s は濁って「ザ行 [z]」（Sonne [ゾネ]）。ss / ß / 語末の s は濁らない「ス [s]」" },
+    { glyph: "T t", name: "テー", ipa: "[teː]", special: false, exArt: "der", exWord: "Tag", exKana: "ターク", exJp: "日・昼", tip: "英語の t と同じく息を伴う明瞭な音。-tion は「ツィオーン」（Station [シュタツィオーン]）と読む" },
+    { glyph: "U u", name: "ウー", ipa: "[uː]", special: false, exArt: "die", exWord: "Uhr", exKana: "ウーア", exJp: "時計・〜時", tip: "日本語の「ウ」と違い、口笛を吹くように唇をしっかり丸めて前に突き出す" },
+    { glyph: "V v", name: "ファウ", ipa: "[faʊ̯]", special: false, exArt: "der", exWord: "Vater", exKana: "ファーター", exJp: "父", tip: "最重要トラップ。ドイツ語本来の語では「ヴ」ではなく「フ [f]」（Vater [ファーター], vier [フィーア]）。外来語のみ「ヴ」（Vase）。" },
+    { glyph: "W w", name: "ヴェー", ipa: "[veː]", special: false, exArt: "das", exWord: "Wasser", exKana: "ヴァッサー", exJp: "水", tip: "英語の W ではなく「ヴ [v]」。上の歯で下唇を軽く噛んで声を震わせる（例：Wien [ヴィーン], Wein [ヴァイン]）" },
+    { glyph: "X x", name: "イクス", ipa: "[ɪks]", special: false, exArt: "das", exWord: "Taxi", exKana: "タクシ", exJp: "タクシー", tip: "常に「クス [ks]」の音。使用頻度は高くない" },
+    { glyph: "Y y", name: "ユプスィロン", ipa: "[ˈʏpsilɔn]", special: false, exArt: "das", exWord: "System", exKana: "ズュステーム", exJp: "システム", tip: "ギリシャ語由来の語では Ü と同じ「ユ [y/ʏ]」の音。英語由来の語では「イ」や「ヤ」になります" },
+    { glyph: "Z z", name: "ツェット", ipa: "[tsɛt]", special: false, exArt: "der", exWord: "Zug", exKana: "ツーク", exJp: "列車", tip: "英語の「ズ」ではなく常に「ツ [ts]」。Zeit（ツァイト＝時間）、zwei（ツヴァイ＝2）、Zug（ツーク＝列車）" },
+    { glyph: "Ä ä", name: "アー・ウムラウト", ipa: "[ɛː]", special: true, exArt: "der", exWord: "Bäcker", exKana: "ベッカー", exJp: "パン屋", tip: "A に点々（ウムラウト）がついた文字。基本は日本語の「エ／エー」とほぼ同じ音。入力できないときは ae で代用可能。" },
+    { glyph: "Ö ö", name: "オー・ウムラウト", ipa: "[øː]", special: true, exArt: "die", exWord: "Öffnung", exKana: "エフヌング", exJp: "開くこと・開店", tip: "コツは「オ」の口（唇を丸く突き出した形）をキープしたまま「エ」と言うこと。Köln（ケルン）、schön（シェーン＝美しい）。代用綴りは oe。" },
+    { glyph: "Ü ü", name: "ウー・ウムラウト", ipa: "[yː]", special: true, exArt: "die", exWord: "Übung", exKana: "ユーブング", exJp: "練習", tip: "コツは「ウ」の口（口笛の形）をキープしたまま「イ」と言うこと。München（ミュンヘン）、Tür（テュア＝ドア）。代用綴りは ue。" },
+    { glyph: "ß", name: "エスツェット", ipa: "[ɛsˈtsɛt]", special: true, exArt: "die", exWord: "Straße", exKana: "シュトラーセ", exJp: "通り・道", tip: "B ではなく、長い母音や二重母音の後ろに置かれる、濁らない「ス [s]」（例：Straße, groß [グロース], heiß [ハイス]）。代用綴りは ss" }
   ],
 
   /* ------------------------------------------------------------------------
@@ -133,7 +133,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "ei / ai  vs  ie",
       sound: "「アイ」vs「イー」",
-      desc: "英語学習者が最も混同しやすい最重要ルール。ei は必ず「アイ」、ie は必ず長い「イー」と読みます。",
+      desc: "英語学習者が最も混同しやすい最重要ルール。ei は必ず「アイ」、ie は必ず長い「イー」と読む",
       examples: [
         { de: "Wein", kana: "ヴァイン（ワイン）" },
         { de: "Wien", kana: "ヴィーン（ウィーン）" },
@@ -144,7 +144,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "eu / äu",
       sound: "「オイ」 [ɔɪ̯]",
-      desc: "eu と äu はどちらも同じ「オイ」の音になります。ドイツ（Deutschland）やユーロ（Euro）もこのルール！",
+      desc: "eu と äu はどちらも「オイ」の音。ドイツ（Deutschland）やユーロ（Euro）もこのルール",
       examples: [
         { de: "Deutsch", kana: "ドイチュ（ドイツ語）" },
         { de: "Euro", kana: "オイロ（ユーロ）" },
@@ -155,7 +155,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "ch（2つの音）",
       sound: "「ヒ」[ç] / 「ハ」[x]",
-      desc: "直前が a, o, u, au のときは喉の奥をこする強い「ハ」[x]、それ以外（i, e, ä, ö, ü など）は日本語の「ヒ」に近い [ç] です。",
+      desc: "直前が a, o, u, au のときは喉の奥をこする強い「ハ」[x]、それ以外（i, e, ä, ö, ü など）は日本語の「ヒ」に近い [ç]",
       examples: [
         { de: "ich", kana: "イヒ（私）" },
         { de: "Buch", kana: "ブーフ（本）" },
@@ -166,7 +166,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "sch / sp- / st-",
       sound: "「シュ / シュプ / シュト」",
-      desc: "sch は常に「シュ」。さらに語頭・音節頭の sp / st も「ス」ではなく「シュプ / シュト」と発音します。",
+      desc: "sch は常に「シュ」。語頭・音節頭の sp / st も「ス」ではなく「シュプ / シュト」と発音する",
       examples: [
         { de: "Schule", kana: "シューレ（学校）" },
         { de: "Sprache", kana: "シュプラーヘ（言語）" },
@@ -177,7 +177,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "V vs W vs Z",
       sound: "V=フ / W=ヴ / Z=ツ",
-      desc: "ローマ字や英語のクセを最初にリセットする3文字。Vater は「ファーター」、Wasser は「ヴァッサー」、Zug は「ツーク」。",
+      desc: "ローマ字や英語のクセを最初にリセットする3文字。Vater は「ファーター」、Wasser は「ヴァッサー」、Zug は「ツーク」",
       examples: [
         { de: "vier", kana: "フィーア（4）" },
         { de: "Wasser", kana: "ヴァッサー（水）" },
@@ -188,7 +188,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "S（語頭・母音前）",
       sound: "濁る「ザ行」[z]",
-      desc: "母音の前の単独 s は日本語の「サ行」ではなく濁った「ザ行」になります。濁らないのは ss / ß / 語末。",
+      desc: "母音の前の単独 s は日本語のサ行ではなく濁った「ザ行」。濁らないのは ss / ß / 語末",
       examples: [
         { de: "Sonne", kana: "ゾネ（太陽）" },
         { de: "Suppe", kana: "ズッペ（スープ）" },
@@ -199,7 +199,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "語末の b / d / g",
       sound: "無声化（p / t / k）",
-      desc: "音節や単語の最後に来る b, d, g は濁らず p, t, k の音になります（ドイツ語特有の「末音無声化」）。",
+      desc: "音節や単語の最後に来る b, d, g は濁らず p, t, k の音になる（ドイツ語特有の「末音無声化」）",
       examples: [
         { de: "Tag", kana: "ターク（日）" },
         { de: "Kind", kana: "キント（子ども）" },
@@ -210,7 +210,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "母音＋h（長音記号）",
       sound: "hを読まずに伸ばす",
-      desc: "母音の後ろに置かれた h は「ハ」と読まず、直前の母音を長く伸ばすサイン（Dehnungs-h）として働きます。",
+      desc: "母音の後ろに置かれた h は「ハ」と読まず、直前の母音を長く伸ばすサイン（Dehnungs-h）として働く",
       examples: [
         { de: "gehen", kana: "ゲーエン（行く）" },
         { de: "fahren", kana: "ファーレン（乗って行く）" },
@@ -221,7 +221,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "語末の -er / -r",
       sound: "軽い「ア」[ɐ]",
-      desc: "語尾の -er は巻き舌にせず、力を抜いた軽い「ア」のように響きます。カタカナの「〜アー」に近いです。",
+      desc: "語尾の -er は巻き舌にせず、力を抜いた軽い「ア」のように響く。カタカナの「〜アー」に近い",
       examples: [
         { de: "Bier", kana: "ビーア（ビール）" },
         { de: "Mutter", kana: "ムッター（母）" },
@@ -232,7 +232,7 @@ window.DEUTSCH_LANG_DATA = {
     {
       pattern: "語末の -ig",
       sound: "「イヒ」[ɪç]",
-      desc: "標準ドイツ語では、語尾の -ig は「イク」ではなく ich と同じ「イヒ」と発音されます（南部方言では「イク」もあり）。",
+      desc: "標準ドイツ語では、語尾の -ig は「イク」ではなく ich と同じ「イヒ」と発音する（南部方言では「イク」もある）",
       examples: [
         { de: "wichtig", kana: "ヴィヒティヒ（重要）" },
         { de: "richtig", kana: "リヒティヒ（正しい）" },
@@ -248,7 +248,7 @@ window.DEUTSCH_LANG_DATA = {
   caseTypes: {
     def: {
       label: "定冠詞 (der / die / das)",
-      desc: "英語の the に相当。「その〜」と特定の名詞を指します。冠詞の語尾で格（は・の・に・を）をはっきり見分けるのがドイツ語の肝です。",
+      desc: "英語の the に相当し、「その〜」と特定の名詞を指す。冠詞の語尾で格（は・の・に・を）を見分けるのがドイツ語の要",
       rows: [
         { k: "nom", name: "1格 (Nominativ)", jp: "〜は・〜が（主語）", m: "d[er]", f: "d[ie]", n: "d[as]", p: "d[ie]" },
         { k: "gen", name: "2格 (Genitiv)", jp: "〜の（所有）", m: "d[es] +(e)s", f: "d[er]", n: "d[es] +(e)s", p: "d[er]" },
@@ -258,7 +258,7 @@ window.DEUTSCH_LANG_DATA = {
     },
     indef: {
       label: "不定冠詞 (ein / eine)",
-      desc: "英語の a / an に相当。「ある1つの〜」。複数形には不定冠詞がつきません（無冠詞）。男性1格・中性1/4格は語尾なしの ein です。",
+      desc: "英語の a / an に相当し、「ある1つの〜」。複数形には不定冠詞がつかない（無冠詞）。男性1格・中性1/4格は語尾なしの ein。",
       rows: [
         { k: "nom", name: "1格 (Nominativ)", jp: "〜は・〜が（主語）", m: "ein", f: "ein[e]", n: "ein", p: "（無冠詞）" },
         { k: "gen", name: "2格 (Genitiv)", jp: "〜の（所有）", m: "ein[es] +(e)s", f: "ein[er]", n: "ein[es] +(e)s", p: "（無冠詞）" },
@@ -268,7 +268,7 @@ window.DEUTSCH_LANG_DATA = {
     },
     kein: {
       label: "否定冠詞 (kein / keine)",
-      desc: "「〜がない / 1つも〜ない」（英語の no に相当）。単数は ein と同じ変化、複数は定冠詞 die の語尾と同じ変化をします。",
+      desc: "「〜がない / 1つも〜ない」（英語の no に相当）。単数は ein と同じ変化、複数は定冠詞 die の語尾と同じ変化をする",
       rows: [
         { k: "nom", name: "1格 (Nominativ)", jp: "〜は（ない）", m: "kein", f: "kein[e]", n: "kein", p: "kein[e]" },
         { k: "gen", name: "2格 (Genitiv)", jp: "〜の（ない）", m: "kein[es] +(e)s", f: "kein[er]", n: "kein[es] +(e)s", p: "kein[er]" },
@@ -278,7 +278,7 @@ window.DEUTSCH_LANG_DATA = {
     },
     mein: {
       label: "所有冠詞 (mein / meine)",
-      desc: "「私の〜」（英語の my）。dein（君の）、sein（彼の）、ihr（彼女の）、unser（私たちの）もまったく同じ語尾変化です！",
+      desc: "「私の〜」（英語の my）。dein（君の）、sein（彼の）、ihr（彼女の）、unser（私たちの）も同じ語尾変化",
       rows: [
         { k: "nom", name: "1格 (Nominativ)", jp: "私の〜は", m: "mein", f: "mein[e]", n: "mein", p: "mein[e]" },
         { k: "gen", name: "2格 (Genitiv)", jp: "私の〜の", m: "mein[es] +(e)s", f: "mein[er]", n: "mein[es] +(e)s", p: "mein[er]" },
@@ -295,7 +295,7 @@ window.DEUTSCH_LANG_DATA = {
       deHtml: "<mark>Der Zug</mark> nach München ist pünktlich.",
       kana: "デア ツーク ナーハ ミュンヘン イスト ピュンクトリヒ",
       jp: "ミュンヘン行きの<strong>その列車は</strong>定刻どおりです。",
-      note: "文の主語（〜は・〜が）は常に1格。名詞は辞書に載っている基本の冠詞（der / die / das）のまま使います。"
+      note: "文の主語（〜は・〜が）は常に1格。名詞は辞書に載っている基本の冠詞（der / die / das）のまま使う"
     },
     gen: {
       title: "2格（Genitiv）＝ 日本語の「〜の」",
@@ -303,7 +303,7 @@ window.DEUTSCH_LANG_DATA = {
       deHtml: "Das ist das Schloss <mark>des Königs</mark>.",
       kana: "ダス イスト ダス シュロス デス ケーニヒス",
       jp: "あれは<strong>その王の</strong>お城です。",
-      note: "「〜の」を表す所有の格。男性・中性名詞の2格では冠詞が des になり、名詞の後ろにも -(e)s がつきます（日常会話では von + 3格で言い換えることも多いです）。"
+      note: "「〜の」を表す所有の格。男性・中性名詞の2格では冠詞が des になり、名詞の後ろにも -(e)s がつく（日常会話では von + 3格で言い換えることも多い）"
     },
     dat: {
       title: "3格（Dativ）＝ 日本語の「〜に」",
@@ -311,7 +311,7 @@ window.DEUTSCH_LANG_DATA = {
       deHtml: "Ich gebe <mark>dem Freund</mark> ein Buch.",
       kana: "イヒ ゲーベ デム フロイント アイン ブーフ",
       jp: "私は<strong>その友人に</strong>本を1冊あげます。",
-      note: "「誰に・何に」を表すのが3格。男性 der → dem、女性 die → der、中性 das → dem、複数 die → den (+名詞にn) へと変化します。前置詞 mit（〜と一緒に）の後ろも常に3格！"
+      note: "「誰に・何に」を表す3格。男性 der → dem、女性 die → der、中性 das → dem、複数 die → den (+名詞にn) へと変化する。前置詞 mit（〜と一緒に）の後ろも常に3格。"
     },
     akk: {
       title: "4格（Akkusativ）＝ 日本語の「〜を」",
@@ -319,7 +319,7 @@ window.DEUTSCH_LANG_DATA = {
       deHtml: "Ich trinke <mark>den Kaffee</mark> ohne Zucker.",
       kana: "イヒ トリンケ デン カフェ オーネ ツッカー",
       jp: "私は<strong>そのコーヒーを</strong>砂糖なしで飲みます。",
-      note: "嬉しい法則！4格で形が変わるのは実は「男性名詞だけ」（der → den / ein → einen）。女性・中性・複数は1格とまったく同じ形なので、まず男性4格の -n を覚えるだけで一気に楽になります。"
+      note: "4格で形が変わるのは実は「男性名詞だけ」（der → den / ein → einen）。女性・中性・複数は1格とまったく同じ形なので、まず男性4格の -n を覚えれば一気に楽になる"
     }
   },
 
@@ -332,7 +332,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "学ぶ・勉強する",
       type: "規則動詞（基本型）",
       perfekt: "hat gelernt",
-      tip: "ドイツ語動詞の最も素直なお手本。語幹 lern- に -e / -st / -t / -en / -t / -en をつけるだけ！",
+      tip: "ドイツ語動詞の最も素直なお手本。語幹 lern- に -e / -st / -t / -en / -t / -en をつけるだけ",
       forms: [
         { p: "ich（私）", stem: "lern", end: "e" },
         { p: "du（君）", stem: "lern", end: "st" },
@@ -349,7 +349,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "〜である・〜にいる（英語の be）",
       type: "最重要・不規則動詞",
       perfekt: "ist gewesen",
-      tip: "英語の am / is / are と同様、最も頻繁に使うため丸暗記が必須です。ich bin / du bist / er ist。",
+      tip: "英語の am / is / are と同様、最も頻繁に使うため丸暗記が必須。ich bin / du bist / er ist",
       forms: [
         { p: "ich（私）", stem: "", end: "bin" },
         { p: "du（君）", stem: "", end: "bist" },
@@ -366,7 +366,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "持っている（英語の have）",
       type: "重要・一部不規則",
       perfekt: "hat gehabt",
-      tip: "du と er/sie/es で b が落ちる（hast / hat）のがポイント。現在完了形の助動詞としても大活躍します。",
+      tip: "du と er/sie/es で b が落ちる（hast / hat）のがポイント。現在完了形の助動詞としても頻出",
       forms: [
         { p: "ich（私）", stem: "hab", end: "e" },
         { p: "du（君）", stem: "ha", end: "st" },
@@ -383,7 +383,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "する・作る（英語の make/do）",
       type: "規則動詞",
       perfekt: "hat gemacht",
-      tip: "「写真を撮る (Fotos machen)」「旅行する (eine Reise machen)」など、万能に使える超頻出動詞です。",
+      tip: "「写真を撮る (Fotos machen)」「旅行する (eine Reise machen)」など、万能に使える超頻出動詞",
       forms: [
         { p: "ich（私）", stem: "mach", end: "e" },
         { p: "du（君）", stem: "mach", end: "st" },
@@ -400,7 +400,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "住んでいる",
       type: "規則動詞",
       perfekt: "hat gewohnt",
-      tip: "自己紹介の定番動詞。「Wo wohnen Sie?（どこにお住まいですか？）」に対して「Ich wohne in Tokio.」と答えます。",
+      tip: "自己紹介の定番動詞。「Wo wohnen Sie?（どこにお住まいですか？）」に対して「Ich wohne in Tokio.」と答える",
       forms: [
         { p: "ich（私）", stem: "wohn", end: "e" },
         { p: "du（君）", stem: "wohn", end: "st" },
@@ -417,7 +417,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "話す（言語を話す）",
       type: "幹母音変化（e → i）",
       perfekt: "hat gesprochen",
-      tip: "du と er/sie/es のときだけ語幹の e が i に変わります（sprichst / spricht）。他の人称は規則どおり！",
+      tip: "du と er/sie/es のときだけ語幹の e が i に変わる（sprichst / spricht）。他の人称は規則どおり",
       forms: [
         { p: "ich（私）", stem: "sprech", end: "e" },
         { p: "du（君）", stem: "sprich", end: "st" },
@@ -434,7 +434,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "（乗り物で）行く・運転する",
       type: "幹母音変化（a → ä）",
       perfekt: "ist gefahren",
-      tip: "du と er/sie/es で a にウムラウトがつき ä になります（fährst / fährt）。移動を表すので完了形は sein を使用。",
+      tip: "du と er/sie/es で a にウムラウトがつき ä になる（fährst / fährt）。移動を表すので完了形は sein を使う",
       forms: [
         { p: "ich（私）", stem: "fahr", end: "e" },
         { p: "du（君）", stem: "fähr", end: "st" },
@@ -451,7 +451,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "読む",
       type: "幹母音変化（e → ie）",
       perfekt: "hat gelesen",
-      tip: "du と er/sie/es で e → ie に変化し、語幹が s で終わるため du の語尾は -t だけ（liest）になります。",
+      tip: "du と er/sie/es で e → ie に変化し、語幹が s で終わるため du の語尾は -t だけ（liest）",
       forms: [
         { p: "ich（私）", stem: "les", end: "e" },
         { p: "du（君）", stem: "lies", end: "t" },
@@ -468,7 +468,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "〜になる（未来・受動の助動詞）",
       type: "重要・不規則変化",
       perfekt: "ist geworden",
-      tip: "「〜になる」だけでなく、未来形（wird + 不定詞）や受動態を作る超重要動詞。du wirst / er wird。",
+      tip: "「〜になる」だけでなく、未来形（wird + 不定詞）や受動態を作る超重要動詞。du wirst / er wird",
       forms: [
         { p: "ich（私）", stem: "werd", end: "e" },
         { p: "du（君）", stem: "wir", end: "st" },
@@ -485,7 +485,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "〜できる（英語の can）",
       type: "話法助動詞（単数語尾なし）",
       perfekt: "hat gekonnt",
-      tip: "話法助動詞は ich と er/sie/es が「同じ形（語尾ゼロ）」になるのが鉄則！本動詞の原形は文末に置きます。",
+      tip: "話法助動詞は ich と er/sie/es が「同じ形（語尾ゼロ）」になるのが鉄則。本動詞の原形は文末に置く",
       forms: [
         { p: "ich（私）", stem: "kann", end: "" },
         { p: "du（君）", stem: "kann", end: "st" },
@@ -502,7 +502,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "〜したい・〜をいただきたい（丁寧）",
       type: "話法助動詞的表現（mögen接続法II式）",
       perfekt: "—（主に現在形で使用）",
-      tip: "カフェやレストランの注文で最強の丁寧表現。「Ich möchte einen Kaffee, bitte.（コーヒーを1つお願いします）」。",
+      tip: "カフェやレストランの注文で最強の丁寧表現。「Ich möchte einen Kaffee, bitte.（コーヒーを1つお願いします）」",
       forms: [
         { p: "ich（私）", stem: "möcht", end: "e" },
         { p: "du（君）", stem: "möcht", end: "est" },
@@ -519,7 +519,7 @@ window.DEUTSCH_LANG_DATA = {
       jp: "〜しなければならない（英語の must）",
       type: "話法助動詞",
       perfekt: "hat gemusst",
-      tip: "「muss / musst / muss」と単数でウムラウトが消えます。否定の nicht müssen は「〜しなくてよい（禁止ではない）」。",
+      tip: "「muss / musst / muss」と単数でウムラウトが消える。否定の nicht müssen は「〜しなくてよい（禁止ではない）」",
       forms: [
         { p: "ich（私）", stem: "muss", end: "" },
         { p: "du（君）", stem: "muss", end: "t" },
@@ -555,7 +555,7 @@ window.DEUTSCH_LANG_DATA = {
       label: "時を先頭に置くと倒置",
       sentence: "Heute lerne ich Deutsch.",
       jp: "今日、私はドイツ語を勉強します。",
-      rule: "「Heute（今日）」を第1位に置いても、動詞は第2位から一歩も動きません！そのため主語 ich が第3位に回ります（主語と動詞の倒置）。",
+      rule: "「Heute（今日）」を第1位に置いても、動詞は第2位から動かない。そのため主語 ich が第3位に回る（主語と動詞の倒置）。",
       slots: [
         { pos: "第1位（時・強調）", token: "Heute", role: "normal" },
         { pos: "第2位 ★定動詞", token: "lerne", role: "v2" },
@@ -568,7 +568,7 @@ window.DEUTSCH_LANG_DATA = {
       label: "枠構造（助動詞＋文末原形）",
       sentence: "Ich möchte in München wohnen.",
       jp: "私はミュンヘンに住みたいです。",
-      rule: "助動詞が第2位、本動詞の原形が文末に置かれ、2つの動詞で文の中身をサンドイッチする「枠構造（Satzklammer）」を作ります。",
+      rule: "助動詞が第2位、本動詞の原形が文末に置かれ、2つの動詞で文の中身を挟む「枠構造（Satzklammer）」を作る。",
       slots: [
         { pos: "第1位（主語）", token: "Ich", role: "normal" },
         { pos: "第2位 ★助動詞", token: "möchte", role: "v2" },
@@ -581,7 +581,7 @@ window.DEUTSCH_LANG_DATA = {
       label: "分離動詞の枠構造",
       sentence: "Der Zug kommt um neun Uhr an.",
       jp: "その列車は9時に到着します。",
-      rule: "ankommen（到着する）のような分離動詞は、現在形では前つづり an が切り離されて文末へ飛びます！最後まで聞き逃さないのがドイツ語リスニングのコツ。",
+      rule: "ankommen（到着する）のような分離動詞は、現在形では前つづり an が切り離されて文末へ飛ぶ。最後まで聞き逃さないのがリスニングのコツ。",
       slots: [
         { pos: "第1位（主語）", token: "Der Zug", role: "normal" },
         { pos: "第2位 ★動詞本体", token: "kommt", role: "v2" },
@@ -594,7 +594,7 @@ window.DEUTSCH_LANG_DATA = {
       label: "副文（weil の動詞後置）",
       sentence: "Ich lerne Deutsch, weil ich Deutschland mag.",
       jp: "ドイツが好きなので、ドイツ語を勉強しています。",
-      rule: "weil（〜なので）、dass（〜ということ）、wenn（〜のとき）などの従属接続詞が導く副文では、定動詞が「一番最後」へ移動します（日本語の語順にそっくり！）。",
+      rule: "weil（〜なので）、dass（〜ということ）、wenn（〜のとき）などの従属接続詞が導く副文では、定動詞が「一番最後」へ移動する（日本語の語順に似ている）。",
       slots: [
         { pos: "主文", token: "Ich lerne Deutsch,", role: "normal" },
         { pos: "従属接続詞", token: "weil", role: "normal" },
@@ -608,18 +608,18 @@ window.DEUTSCH_LANG_DATA = {
      7. 日本語に溶け込んだドイツ語 ＆ 英語との姉妹関係
      ------------------------------------------------------------------------ */
   loanwords: [
-    { jp: "アルバイト", de: "die Arbeit", kana: "アルバイト", note: "ドイツ語では非正規に限らず「労働・仕事全般」を意味します（学生バイトは Nebenjob / Studentenjob）。" },
-    { jp: "リュックサック", de: "der Rucksack", kana: "リュックザック", note: "Rücken（背中）＋ Sack（袋）。そのまま英語圏でも使われるドイツ語です。" },
-    { jp: "バウムクーヘン", de: "der Baumkuchen", kana: "バウムクーヘン", note: "Baum（木）＋ Kuchen（ケーキ）。実は日本の方がドイツ本国より圧倒的に普及しているお菓子です！" },
-    { jp: "エネルギー", de: "die Energie", kana: "エネルギ―", note: "英語エナジーではなくドイツ語読みが定着。日本の近代科学・医学がドイツから学んだ名残です。" },
-    { jp: "アレルギー", de: "die Allergie", kana: "アレルギ―", note: "オーストリアの小児科医ピルケが1906年に命名した医学用語がそのまま日本語に入りました。" },
-    { jp: "カルテ", de: "die Karte", kana: "カルテ", note: "原義は「カード・地図・メニュー」。日本の医療現場では診療録（Krankenkarte）の略として定着。" },
-    { jp: "グミ", de: "der Gummi", kana: "グミ", note: "本来は「ゴム」。ドイツのハリボー社（ボン発祥）のグミベア（Gummibärchen）が世界中で大ヒット。" },
-    { jp: "メルヘン", de: "das Märchen", kana: "メーアヒェン", note: "グリム童話（Grimms Märchen）でおなじみ「童話・おとぎ話」。-chen がつくので中性名詞 das！" },
-    { jp: "ヒュッテ", de: "die Hütte", kana: "ヒュッテ", note: "山小屋。日本の登山文化にはアイゼン（Steigeisen）、ザイル（Seil）、ゲレンデ（Gelände）などドイツ語が満載です。" },
-    { jp: "テーマ", de: "das Thema", kana: "テーマ", note: "ギリシャ語由来ですが、英語のシーム（theme）ではなくドイツ語読みの「テーマ」が定着しました。" },
-    { jp: "ノイローゼ", de: "die Neurose", kana: "ノイローゼ", note: "神経症を指すドイツ医学由来の言葉。現代ドイツでは一般的な日常語より専門用語として使われます。" },
-    { jp: "シュラフ", de: "der Schlafsack", kana: "シュラーフザック", note: "Schlaf（睡眠）＋ Sack（袋）で寝袋。登山用語では略して「シュラフ」と呼ばれます。" }
+    { jp: "アルバイト", de: "die Arbeit", kana: "アルバイト", note: "ドイツ語では非正規に限らず「労働・仕事全般」を意味する（学生バイトは Nebenjob / Studentenjob）" },
+    { jp: "リュックサック", de: "der Rucksack", kana: "リュックザック", note: "Rücken（背中）＋ Sack（袋）。英語圏でもそのまま使われるドイツ語" },
+    { jp: "バウムクーヘン", de: "der Baumkuchen", kana: "バウムクーヘン", note: "Baum（木）＋ Kuchen（ケーキ）。実は日本の方がドイツ本国より普及しているお菓子" },
+    { jp: "エネルギー", de: "die Energie", kana: "エネルギ―", note: "英語エナジーではなくドイツ語読みが定着。日本の近代科学・医学がドイツから学んだ名残" },
+    { jp: "アレルギー", de: "die Allergie", kana: "アレルギ―", note: "オーストリアの小児科医ピルケが1906年に命名した医学用語がそのまま日本語に入った" },
+    { jp: "カルテ", de: "die Karte", kana: "カルテ", note: "原義は「カード・地図・メニュー」。日本の医療現場では診療録（Krankenkarte）の略として定着" },
+    { jp: "グミ", de: "der Gummi", kana: "グミ", note: "本来は「ゴム」。ドイツのハリボー社（ボン発祥）のグミベア（Gummibärchen）が世界中で大ヒット" },
+    { jp: "メルヘン", de: "das Märchen", kana: "メーアヒェン", note: "グリム童話（Grimms Märchen）でおなじみの「童話・おとぎ話」。-chen がつくので中性名詞 das" },
+    { jp: "ヒュッテ", de: "die Hütte", kana: "ヒュッテ", note: "山小屋。日本の登山文化にはアイゼン（Steigeisen）、ザイル（Seil）、ゲレンデ（Gelände）などドイツ語が多い" },
+    { jp: "テーマ", de: "das Thema", kana: "テーマ", note: "ギリシャ語由来だが、英語のシーム（theme）ではなくドイツ語読みの「テーマ」が定着した" },
+    { jp: "ノイローゼ", de: "die Neurose", kana: "ノイローゼ", note: "神経症を指すドイツ医学由来の言葉。現代ドイツでは日常語より専門用語として使われる" },
+    { jp: "シュラフ", de: "der Schlafsack", kana: "シュラーフザック", note: "Schlaf（睡眠）＋ Sack（袋）で寝袋。登山用語では略して「シュラフ」と呼ぶ" }
   ],
 
   cognates: [
@@ -638,46 +638,46 @@ window.DEUTSCH_LANG_DATA = {
      ------------------------------------------------------------------------ */
   phrases: [
     // あいさつ・基本
-    { cat: "greet", catLabel: "あいさつ・基本", de: "Guten Tag!", kana: "グーテン ターク", jp: "こんにちは！", tip: "昼間の最も標準的で丁寧な挨拶。朝は Guten Morgen!、夕方は Guten Abend!、カジュアルには Hallo! を使います。" },
-    { cat: "greet", catLabel: "あいさつ・基本", de: "Vielen Dank! / Danke schön!", kana: "フィーレン ダンク / ダンケ シェーン", jp: "ありがとうございます！", tip: "返答は「Bitte schön!（どういたしまして）」や「Gern geschehen!（喜んで）」が自然です。" },
-    { cat: "greet", catLabel: "あいさつ・基本", de: "Entschuldigung!", kana: "エントシュルディグング", jp: "すみません / 失礼します", tip: "店員さんを呼ぶとき、人混みを通るとき、軽く謝るときまで万能に使える最重要フレーズです。" },
-    { cat: "greet", catLabel: "あいさつ・基本", de: "Auf Wiedersehen! / Tschüss!", kana: "アウフ ヴィーダーゼーエン / チュース", jp: "さようなら / またね！", tip: "お店や目上の人には Auf Wiedersehen!、友人やカジュアルな場面では Tschüss!（北部〜全国で広く通用）を使います。" },
-    { cat: "greet", catLabel: "あいさつ・基本", de: "Wie geht es Ihnen?", kana: "ヴィー ゲート エス イーネン", jp: "お元気ですか？（丁寧）", tip: "親しい間柄なら「Wie geht's?（ヴィー ゲーツ）」。返事は「Gut, danke! Und Ihnen?（元気です、あなたは？）」が定番。" },
+    { cat: "greet", catLabel: "あいさつ・基本", de: "Guten Tag!", kana: "グーテン ターク", jp: "こんにちは！", tip: "昼間の最も標準的で丁寧な挨拶。朝は Guten Morgen!、夕方は Guten Abend!、カジュアルには Hallo!" },
+    { cat: "greet", catLabel: "あいさつ・基本", de: "Vielen Dank! / Danke schön!", kana: "フィーレン ダンク / ダンケ シェーン", jp: "ありがとうございます！", tip: "返答は「Bitte schön!（どういたしまして）」や「Gern geschehen!（喜んで）」が自然" },
+    { cat: "greet", catLabel: "あいさつ・基本", de: "Entschuldigung!", kana: "エントシュルディグング", jp: "すみません / 失礼します", tip: "店員を呼ぶとき、人混みを通るとき、軽く謝るときまで使える最重要フレーズ" },
+    { cat: "greet", catLabel: "あいさつ・基本", de: "Auf Wiedersehen! / Tschüss!", kana: "アウフ ヴィーダーゼーエン / チュース", jp: "さようなら / またね！", tip: "お店や目上の人には Auf Wiedersehen!、友人やカジュアルな場面では Tschüss!（北部〜全国で広く通用）を使う" },
+    { cat: "greet", catLabel: "あいさつ・基本", de: "Wie geht es Ihnen?", kana: "ヴィー ゲート エス イーネン", jp: "お元気ですか？（丁寧）", tip: "親しい間柄なら「Wie geht's?（ヴィー ゲーツ）」。返事は「Gut, danke! Und Ihnen?（元気です、あなたは？）」が定番" },
 
     // カフェ・レストラン
-    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Ich möchte einen Kaffee, bitte.", kana: "イヒ メヒテ アイネン カフェ ビッテ", jp: "コーヒーを1つお願いします。", tip: "注文の黄金パターン「Ich möchte + 4格 + bitte」。ビールなら ein Bier、炭酸なしの水なら ein stilles Wasser。" },
-    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Die Speisekarte, bitte.", kana: "ディ シュパイゼカルテ ビッテ", jp: "メニューをお願いします。", tip: "ドイツのレストランでは好きな席に座り、店員さんと目を合わせて注文するのが一般的です。" },
-    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Zahlen, bitte!", kana: "ツァーレン ビッテ", jp: "お会計をお願いします！", tip: "レジではなくテーブル会計が基本。「Zusammen oder getrennt?（ご一緒ですか、別々ですか？）」と聞かれます。" },
-    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Getrennt, bitte. / Stimmt so.", kana: "ゲトレント ビッテ / シュティムト ゾー", jp: "別々でお願いします / お釣りは結構です。", tip: "チップ込みの切りのいい金額を伝えて「Stimmt so!（それで合っています＝お釣り不要）」と言うとスマートです。" },
-    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Es schmeckt sehr gut!", kana: "エス シュメクト ゼーア グート", jp: "とても美味しいです！", tip: "食事中に店員さんから「Schmeckt es Ihnen?（お味はどうですか？）」とよく聞かれます。笑顔で「Sehr gut!」と返しましょう。" },
-    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Zum Mitnehmen, bitte.", kana: "ツム ミットネーメン ビッテ", jp: "テイクアウト（持ち帰り）でお願いします。", tip: "パン屋やカフェで「Hier essen oder zum Mitnehmen?（店内ですか持ち帰りですか？）」と聞かれたときの定番回答。" },
+    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Ich möchte einen Kaffee, bitte.", kana: "イヒ メヒテ アイネン カフェ ビッテ", jp: "コーヒーを1つお願いします。", tip: "注文の黄金パターン「Ich möchte + 4格 + bitte」。ビールなら ein Bier、炭酸なしの水なら ein stilles Wasser" },
+    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Die Speisekarte, bitte.", kana: "ディ シュパイゼカルテ ビッテ", jp: "メニューをお願いします。", tip: "ドイツのレストランでは好きな席に座り、店員と目を合わせて注文するのが一般的" },
+    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Zahlen, bitte!", kana: "ツァーレン ビッテ", jp: "お会計をお願いします！", tip: "レジではなくテーブル会計が基本。「Zusammen oder getrennt?（ご一緒ですか、別々ですか？）」と聞かれる" },
+    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Getrennt, bitte. / Stimmt so.", kana: "ゲトレント ビッテ / シュティムト ゾー", jp: "別々でお願いします / お釣りは結構です。", tip: "チップ込みの切りのいい金額を伝えて「Stimmt so!（それで合っています＝お釣り不要）」と言うとスマート" },
+    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Es schmeckt sehr gut!", kana: "エス シュメクト ゼーア グート", jp: "とても美味しいです！", tip: "食事中に店員から「Schmeckt es Ihnen?（お味はどうですか？）」とよく聞かれる。笑顔で「Sehr gut!」と返す" },
+    { cat: "cafe", catLabel: "カフェ・レストラン", de: "Zum Mitnehmen, bitte.", kana: "ツム ミットネーメン ビッテ", jp: "テイクアウト（持ち帰り）でお願いします。", tip: "パン屋やカフェで「Hier essen oder zum Mitnehmen?（店内ですか持ち帰りですか？）」と聞かれたときの定番回答" },
 
     // 鉄道・移動
-    { cat: "rail", catLabel: "鉄道・移動", de: "Wo ist der Hauptbahnhof?", kana: "ヴォー イスト デア ハウプトバーンホーフ", jp: "中央駅はどこですか？", tip: "主要都市の中央駅は Hbf (Hauptbahnhof) と略記されます。Sバーン（近郊電車）やUバーン（地下鉄）との乗換拠点です。" },
-    { cat: "rail", catLabel: "鉄道・移動", de: "Eine Fahrkarte nach München, bitte.", kana: "アイネ ファールカルテ ナーハ ミュンヘン ビッテ", jp: "ミュンヘン行きの切符を1枚お願いします。", tip: "往復なら hin und zurück（ヒン ウント ツリュク）。券売機は英語表示にも切り替えられます。" },
-    { cat: "rail", catLabel: "鉄道・移動", de: "Von welchem Gleis fährt der Zug ab?", kana: "フォン ヴェルヒェム グライス フェーアト デア ツーク アップ", jp: "その列車は何番線から出発しますか？", tip: "ドイツ鉄道（DB）は直前のホーム変更（Gleiswechsel）が珍しくないため、電光掲示板の Gleis 表示を要チェック！" },
-    { cat: "rail", catLabel: "鉄道・移動", de: "Ist dieser Platz noch frei?", kana: "イスト ディーザー プラッツ ノッホ フライ", jp: "この席はまだ空いていますか？", tip: "ICEなど長距離列車で指定席表示（ggf. freigeben 等）がない席に座る前のマナーとして必ず一言かけます。" },
-    { cat: "rail", catLabel: "鉄道・移動", de: "Muss ich hier umsteigen?", kana: "ムス イヒ ヒーア ウムシュタイゲン", jp: "ここで乗り換える必要がありますか？", tip: "umsteigen は分離動詞。「Wo muss ich aussteigen?（どこで降りればいいですか？）」も合わせて覚えると安心です。" },
+    { cat: "rail", catLabel: "鉄道・移動", de: "Wo ist der Hauptbahnhof?", kana: "ヴォー イスト デア ハウプトバーンホーフ", jp: "中央駅はどこですか？", tip: "主要都市の中央駅は Hbf (Hauptbahnhof) と略記される。Sバーン（近郊電車）やUバーン（地下鉄）との乗換拠点" },
+    { cat: "rail", catLabel: "鉄道・移動", de: "Eine Fahrkarte nach München, bitte.", kana: "アイネ ファールカルテ ナーハ ミュンヘン ビッテ", jp: "ミュンヘン行きの切符を1枚お願いします。", tip: "往復なら hin und zurück（ヒン ウント ツリュク）。券売機は英語表示にも切り替えられる" },
+    { cat: "rail", catLabel: "鉄道・移動", de: "Von welchem Gleis fährt der Zug ab?", kana: "フォン ヴェルヒェム グライス フェーアト デア ツーク アップ", jp: "その列車は何番線から出発しますか？", tip: "ドイツ鉄道（DB）は直前のホーム変更（Gleiswechsel）が珍しくないため、電光掲示板の Gleis 表示を要チェック" },
+    { cat: "rail", catLabel: "鉄道・移動", de: "Ist dieser Platz noch frei?", kana: "イスト ディーザー プラッツ ノッホ フライ", jp: "この席はまだ空いていますか？", tip: "ICEなど長距離列車で指定席表示（ggf. freigeben 等）がない席に座る前のマナーとして必ず一言かけます" },
+    { cat: "rail", catLabel: "鉄道・移動", de: "Muss ich hier umsteigen?", kana: "ムス イヒ ヒーア ウムシュタイゲン", jp: "ここで乗り換える必要がありますか？", tip: "umsteigen は分離動詞。「Wo muss ich aussteigen?（どこで降りればいいですか？）」も合わせて覚えると安心" },
 
     // 買い物・ホテル
-    { cat: "shop", catLabel: "買い物・ホテル", de: "Wie viel kostet das?", kana: "ヴィー フィール コステット ダス", jp: "これはいくらですか？", tip: "クリスマスマーケットや市場で大活躍。値段を言われたら数字（ユーロ Euro / セント Cent）を聞き取ります。" },
-    { cat: "shop", catLabel: "買い物・ホテル", de: "Kann ich mit Karte bezahlen?", kana: "カン イヒ ミット カルテ ベツァーレン", jp: "カードで支払えますか？", tip: "ドイツは近年キャッシュレスが進みましたが、小規模なパン屋や屋台は現金（Bargeld）のみの場合もあるため確認が安心。" },
-    { cat: "shop", catLabel: "買い物・ホテル", de: "Ich habe ein Zimmer reserviert.", kana: "イヒ ハーベ アイン ツィマー レゼルヴィーアト", jp: "部屋を予約しています。", tip: "ホテルチェックインの基本フレーズ。続けて「Mein Name ist ...（私の名前は〜です）」と伝えます。" },
-    { cat: "shop", catLabel: "買い物・ホテル", de: "Ich schaue mich nur um, danke.", kana: "イヒ シャウエ ミヒ ヌーア ウム ダンケ", jp: "見ているだけです、ありがとう。", tip: "お店で「Kann ich Ihnen helfen?（何かお探しですか？）」と声をかけられたときの丁寧な返し方。" },
-    { cat: "shop", catLabel: "買い物・ホテル", de: "Brauche ich eine Tüte? Nein, danke.", kana: "ブラウヒェ イヒ アイネ テューテ？ナイン ダンケ", jp: "袋はいりますか？いいえ、結構です。", tip: "スーパーのレジは超高速！エコバッグ（Stofftasche）を持参し、商品のバーコードが通ったらすぐ袋へ詰めるのがドイツ流。" },
+    { cat: "shop", catLabel: "買い物・ホテル", de: "Wie viel kostet das?", kana: "ヴィー フィール コステット ダス", jp: "これはいくらですか？", tip: "クリスマスマーケットや市場で活躍。値段を言われたら数字（ユーロ Euro / セント Cent）を聞き取る" },
+    { cat: "shop", catLabel: "買い物・ホテル", de: "Kann ich mit Karte bezahlen?", kana: "カン イヒ ミット カルテ ベツァーレン", jp: "カードで支払えますか？", tip: "近年キャッシュレスが進んだが、小規模なパン屋や屋台は現金（Bargeld）のみの場合もあるため確認する" },
+    { cat: "shop", catLabel: "買い物・ホテル", de: "Ich habe ein Zimmer reserviert.", kana: "イヒ ハーベ アイン ツィマー レゼルヴィーアト", jp: "部屋を予約しています。", tip: "ホテルチェックインの基本フレーズ。続けて「Mein Name ist ...（私の名前は〜です）」と伝える" },
+    { cat: "shop", catLabel: "買い物・ホテル", de: "Ich schaue mich nur um, danke.", kana: "イヒ シャウエ ミヒ ヌーア ウム ダンケ", jp: "見ているだけです、ありがとう。", tip: "お店で「Kann ich Ihnen helfen?（何かお探しですか？）」と声をかけられたときの丁寧な返し方" },
+    { cat: "shop", catLabel: "買い物・ホテル", de: "Brauche ich eine Tüte? Nein, danke.", kana: "ブラウヒェ イヒ アイネ テューテ？ナイン ダンケ", jp: "袋はいりますか？いいえ、結構です。", tip: "スーパーのレジは超高速。エコバッグ（Stofftasche）を持参し、バーコードが通ったらすぐ袋へ詰めるのがドイツ流" },
 
     // 困ったとき・学習中
-    { cat: "help", catLabel: "困ったとき", de: "Sprechen Sie Englisch?", kana: "シュプレヒェン ジー エングリシュ", jp: "英語を話されますか？", tip: "都市部や若い世代は高い英語力を持ちますが、最初にドイツ語で一言尋ねるとぐっと親切に対応してもらえます。" },
-    { cat: "help", catLabel: "困ったとき", de: "Können Sie das bitte langsamer sagen?", kana: "ケネン ジー ダス ビッテ ラングザーマー ザーゲン", jp: "もう少しゆっくり言っていただけますか？", tip: "学習中の最強フレーズ。「Ich lerne noch Deutsch.（まだドイツ語を勉強中です）」を添えると大抵ほほ笑んでもらえます。" },
-    { cat: "help", catLabel: "困ったとき", de: "Ich verstehe das leider nicht.", kana: "イヒ フェアシュテーエ ダス ライダー ニヒト", jp: "すみません、それが分かりません。", tip: "leider（残念ながら）を入れると、ぶっきらぼうにならず柔らかい丁寧表現になります。" },
-    { cat: "help", catLabel: "困ったとき", de: "Wo ist die Toilette, bitte?", kana: "ヴォー イスト ディ トイレッテ ビッテ", jp: "お手洗いはどこですか？", tip: "駅や商業施設のトイレは有料（0.5〜1ユーロ）が多いので、小銭やタッチ決済カードを用意しておくと安心です。" },
-    { cat: "help", catLabel: "困ったとき", de: "Hilfe! Ich brauche einen Arzt.", kana: "ヒルフェ！イヒ ブラウヒェ アイネン アルツト", jp: "助けて！医者が必要です。", tip: "ドイツの緊急通報は警察 110、救急・消防 112（EU共通）。薬局は赤い A マークの Apotheke です。" },
+    { cat: "help", catLabel: "困ったとき", de: "Sprechen Sie Englisch?", kana: "シュプレヒェン ジー エングリシュ", jp: "英語を話されますか？", tip: "都市部や若い世代は英語力が高いが、最初にドイツ語で一言尋ねるとより親切に対応してもらえる" },
+    { cat: "help", catLabel: "困ったとき", de: "Können Sie das bitte langsamer sagen?", kana: "ケネン ジー ダス ビッテ ラングザーマー ザーゲン", jp: "もう少しゆっくり言っていただけますか？", tip: "学習中の最強フレーズ。「Ich lerne noch Deutsch.（まだドイツ語を勉強中です）」を添えると大抵ほほ笑んでもらえる" },
+    { cat: "help", catLabel: "困ったとき", de: "Ich verstehe das leider nicht.", kana: "イヒ フェアシュテーエ ダス ライダー ニヒト", jp: "すみません、それが分かりません。", tip: "leider（残念ながら）を入れると、ぶっきらぼうにならず柔らかい丁寧表現になる" },
+    { cat: "help", catLabel: "困ったとき", de: "Wo ist die Toilette, bitte?", kana: "ヴォー イスト ディ トイレッテ ビッテ", jp: "お手洗いはどこですか？", tip: "駅や商業施設のトイレは有料（0.5〜1ユーロ）が多いので、小銭やタッチ決済カードを用意する" },
+    { cat: "help", catLabel: "困ったとき", de: "Hilfe! Ich brauche einen Arzt.", kana: "ヒルフェ！イヒ ブラウヒェ アイネン アルツト", jp: "助けて！医者が必要です。", tip: "ドイツの緊急通報は警察 110、救急・消防 112（EU共通）。薬局は赤い A マークの Apotheke" },
 
     // 交流・褒める
-    { cat: "social", catLabel: "交流・褒める", de: "Ich komme aus Japan.", kana: "イヒ コメ アウス ヤーパン", jp: "日本から来ました。", tip: "親日家が多く、アニメ・食・伝統文化・鉄道など会話が弾みやすい一言です。" },
-    { cat: "social", catLabel: "交流・褒める", de: "Diese Stadt ist wunderschön!", kana: "ディーゼ シュタット イスト ヴンダーシェーン", jp: "この街は本当に美しいですね！", tip: "wunderschön（息を呑むほど美しい）は地元の人に喜ばれる最高の褒め言葉です。" },
-    { cat: "social", catLabel: "交流・褒める", de: "Prost! / Zum Wohl!", kana: "プロースト / ツム ヴォール", jp: "乾杯！", tip: "ドイツの乾杯マナーは「相手の目を見てグラスを合わせる」こと！目を逸らすと『7年間運が悪くなる』というジョークがあります。" },
-    { cat: "social", catLabel: "交流・褒める", de: "Schönes Wochenende!", kana: "シェーネス ヴォッヘンエンデ", jp: "よい週末を！", tip: "金曜の午後、お店・職場・駅の売店まで街中で飛び交う温かい挨拶。返事は「Gleichfalls!（あなたもね！）」。" }
+    { cat: "social", catLabel: "交流・褒める", de: "Ich komme aus Japan.", kana: "イヒ コメ アウス ヤーパン", jp: "日本から来ました。", tip: "親日家が多く、アニメ・食・伝統文化・鉄道など会話が弾みやすい一言" },
+    { cat: "social", catLabel: "交流・褒める", de: "Diese Stadt ist wunderschön!", kana: "ディーゼ シュタット イスト ヴンダーシェーン", jp: "この街は本当に美しいですね！", tip: "wunderschön（息を呑むほど美しい）は地元の人に喜ばれる最高の褒め言葉" },
+    { cat: "social", catLabel: "交流・褒める", de: "Prost! / Zum Wohl!", kana: "プロースト / ツム ヴォール", jp: "乾杯！", tip: "ドイツの乾杯マナーは「相手の目を見てグラスを合わせる」。目を逸らすと「7年間運が悪くなる」というジョークがある" },
+    { cat: "social", catLabel: "交流・褒める", de: "Schönes Wochenende!", kana: "シェーネス ヴォッヘンエンデ", jp: "よい週末を！", tip: "金曜の午後、お店・職場・駅の売店まで街中で飛び交う温かい挨拶。返事は「Gleichfalls!（あなたもね）」" }
   ],
 
   /* ------------------------------------------------------------------------
