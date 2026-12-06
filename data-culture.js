@@ -452,7 +452,7 @@ window.DEUTSCH_CULTURE_DATA = {
       foods: [
         { name: "マウルタッシェン（Maultaschen）", desc: "ひき肉とほうれん草をパスタ生地で包んだシュヴァーベン風巨大ラビオリ" },
         { name: "ケーゼシュペッツレ（Käsespätzle）", desc: "もちもちの手打ち卵麺にとろけるチーズと揚げ玉ねぎを絡めた絶品郷土料理" },
-        { name: "トリンガー（Trollinger）", desc: "市内の丘でも栽培される軽やかで飲みやすい地元の赤ワイン" }
+        { name: "トロリンガー（Trollinger）", desc: "市内の丘でも栽培される軽やかで飲みやすい地元の赤ワイン" }
       ],
       travelTip: "シュヴァーベン地方は「勤勉で節約上手、家事・掃除好き（Kehrwoche＝階段掃除当番文化）」として知られる気質。黒い森（Schwarzwald）観光の拠点にも便利"
     },
