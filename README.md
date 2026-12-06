@@ -2,7 +2,7 @@
 
 日本人がゼロからドイツ語を体系的に学び、あわせてドイツの文化・暮らし・主要12都市まで一気通貫で理解できるインタラクティブWeb学習サイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/german-atlas/
+- **公開URL（GitHub Pages）**: https://german-atlas.hisator-notebook.com/
 
 ## 主な収録コンテンツ
 
