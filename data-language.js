@@ -95,14 +95,14 @@ window.DEUTSCH_LANG_DATA = {
      ------------------------------------------------------------------------ */
   alphabet: [
     { glyph: "A a", name: "アー", ipa: "[aː]", special: false, exArt: "der", exWord: "Apfel", exKana: "アプフェル", exJp: "りんご", tip: "日本語の「ア」より少し大きく口を開けてはっきり発音する。長母音は「アー」、短母音は「ア」" },
-    { glyph: "B b", name: "ベー", ipa: "[beː]", special: false, exArt: "das", exWord: "Brot", exKana: "ブロート", exJp: "パン", tip: "語頭・語中では「ブ」ですが、語末や音節末では無声化して「プ」の音になります（例：ab [アップ]）" },
+    { glyph: "B b", name: "ベー", ipa: "[beː]", special: false, exArt: "das", exWord: "Brot", exKana: "ブロート", exJp: "パン", tip: "語頭・語中では「ブ」だが、語末や音節末では無声化して「プ」の音になる（例：ab [アップ]）" },
     { glyph: "C c", name: "ツェー", ipa: "[tseː]", special: false, exArt: "das", exWord: "Café", exKana: "カフェ", exJp: "カフェ", tip: "単独では外来語に多く、ドイツ語本来の語では ch / ck / sch の組み合わせで頻出する" },
     { glyph: "D d", name: "デー", ipa: "[deː]", special: false, exArt: "das", exWord: "Dorf", exKana: "ドルフ", exJp: "村", tip: "語末・音節末では無声化して「ト」と発音します（例：Hund [フント]＝犬、Kind [キント]＝子ども）" },
     { glyph: "E e", name: "エー", ipa: "[eː]", special: false, exArt: "die", exWord: "Erde", exKana: "エアデ", exJp: "地球・大地", tip: "語末の -e は力を抜いた曖昧母音 [ə]（例：Danke [ダンケ]）。アクセントがあるときははっきり「エ／エー」" },
     { glyph: "F f", name: "エフ", ipa: "[ɛf]", special: false, exArt: "der", exWord: "Freund", exKana: "フロイント", exJp: "友人", tip: "上の歯で下唇を軽く噛んで息を押し出す [f] の音。日本語の「フ」より摩擦を強くする" },
-    { glyph: "G g", name: "ゲー", ipa: "[ɡeː]", special: false, exArt: "der", exWord: "Garten", exKana: "ガルテン", exJp: "庭", tip: "基本は「グ」ですが、語末では「ク」（Tag [ターク]）、語末の -ig は標準発音で「イヒ」（wichtig [ヴィヒティヒ]）になります" },
+    { glyph: "G g", name: "ゲー", ipa: "[ɡeː]", special: false, exArt: "der", exWord: "Garten", exKana: "ガルテン", exJp: "庭", tip: "基本は「グ」だが、語末では「ク」（Tag [ターク]）、語末の -ig は標準発音で「イヒ」（wichtig [ヴィヒティヒ]）になる" },
     { glyph: "H h", name: "ハー", ipa: "[haː]", special: false, exArt: "das", exWord: "Haus", exKana: "ハウス", exJp: "家", tip: "語頭では息を吐く「ハ」。母音の後ろの h は発音せず直前の母音を長く伸ばす（例：fahren [ファーレン]）" },
-    { glyph: "I i", name: "イー", ipa: "[iː]", special: false, exArt: "die", exWord: "Insel", exKana: "インゼル", exJp: "島", tip: "日本語の「イ」に近い音。ie と書くと常に長い「イー」（例：Liebe [リーベ]＝愛）になります" },
+    { glyph: "I i", name: "イー", ipa: "[iː]", special: false, exArt: "die", exWord: "Insel", exKana: "インゼル", exJp: "島", tip: "日本語の「イ」に近い音。ie と書くと常に長い「イー」（例：Liebe [リーベ]＝愛）になる" },
     { glyph: "J j", name: "ヨット", ipa: "[jɔt]", special: false, exArt: "das", exWord: "Jahr", exKana: "ヤーア", exJp: "年", tip: "英語の「ジェイ」ではなく日本語の「ヤ行 [j]」。Ja（ヤー＝はい）、Japan（ヤーパン＝日本）に注意" },
     { glyph: "K k", name: "カー", ipa: "[kaː]", special: false, exArt: "der", exWord: "Kaffee", exKana: "カフェ", exJp: "コーヒー", tip: "息をしっかり伴う明瞭な「ク」。Kultur（クルトゥーア＝文化）のように力強く発音する" },
     { glyph: "L l", name: "エル", ipa: "[ɛl]", special: false, exArt: "das", exWord: "Licht", exKana: "リヒﾄ", exJp: "光", tip: "舌先を上の前歯の裏の歯茎に軽くつけて発音する。英語ほどこもらないクリアな L" },
@@ -118,7 +118,7 @@ window.DEUTSCH_LANG_DATA = {
     { glyph: "V v", name: "ファウ", ipa: "[faʊ̯]", special: false, exArt: "der", exWord: "Vater", exKana: "ファーター", exJp: "父", tip: "最重要トラップ。ドイツ語本来の語では「ヴ」ではなく「フ [f]」（Vater [ファーター], vier [フィーア]）。外来語のみ「ヴ」（Vase）。" },
     { glyph: "W w", name: "ヴェー", ipa: "[veː]", special: false, exArt: "das", exWord: "Wasser", exKana: "ヴァッサー", exJp: "水", tip: "英語の W ではなく「ヴ [v]」。上の歯で下唇を軽く噛んで声を震わせる（例：Wien [ヴィーン], Wein [ヴァイン]）" },
     { glyph: "X x", name: "イクス", ipa: "[ɪks]", special: false, exArt: "das", exWord: "Taxi", exKana: "タクシ", exJp: "タクシー", tip: "常に「クス [ks]」の音。使用頻度は高くない" },
-    { glyph: "Y y", name: "ユプスィロン", ipa: "[ˈʏpsilɔn]", special: false, exArt: "das", exWord: "System", exKana: "ズュステーム", exJp: "システム", tip: "ギリシャ語由来の語では Ü と同じ「ユ [y/ʏ]」の音。英語由来の語では「イ」や「ヤ」になります" },
+    { glyph: "Y y", name: "ユプスィロン", ipa: "[ˈʏpsilɔn]", special: false, exArt: "das", exWord: "System", exKana: "ズュステーム", exJp: "システム", tip: "ギリシャ語由来の語では Ü と同じ「ユ [y/ʏ]」の音。英語由来の語では「イ」や「ヤ」になる" },
     { glyph: "Z z", name: "ツェット", ipa: "[tsɛt]", special: false, exArt: "der", exWord: "Zug", exKana: "ツーク", exJp: "列車", tip: "英語の「ズ」ではなく常に「ツ [ts]」。Zeit（ツァイト＝時間）、zwei（ツヴァイ＝2）、Zug（ツーク＝列車）" },
     { glyph: "Ä ä", name: "アー・ウムラウト", ipa: "[ɛː]", special: true, exArt: "der", exWord: "Bäcker", exKana: "ベッカー", exJp: "パン屋", tip: "A に点々（ウムラウト）がついた文字。基本は日本語の「エ／エー」とほぼ同じ音。入力できないときは ae で代用可能。" },
     { glyph: "Ö ö", name: "オー・ウムラウト", ipa: "[øː]", special: true, exArt: "die", exWord: "Öffnung", exKana: "エフヌング", exJp: "開くこと・開店", tip: "コツは「オ」の口（唇を丸く突き出した形）をキープしたまま「エ」と言うこと。Köln（ケルン）、schön（シェーン＝美しい）。代用綴りは oe。" },
@@ -542,7 +542,7 @@ window.DEUTSCH_LANG_DATA = {
       label: "基本の平叙文 (V2)",
       sentence: "Ich lerne heute Deutsch.",
       jp: "私は今日、ドイツ語を勉強します。",
-      rule: "ドイツ語の平叙文では、人称変化した動詞（定動詞）が必ず「第2位（V2）」に座ります。",
+      rule: "ドイツ語の平叙文では、人称変化した動詞（定動詞）が必ず「第2位（V2）」に座る",
       slots: [
         { pos: "第1位（主語）", token: "Ich", role: "normal" },
         { pos: "第2位 ★定動詞", token: "lerne", role: "v2" },
@@ -656,7 +656,7 @@ window.DEUTSCH_LANG_DATA = {
     { cat: "rail", catLabel: "鉄道・移動", de: "Wo ist der Hauptbahnhof?", kana: "ヴォー イスト デア ハウプトバーンホーフ", jp: "中央駅はどこですか？", tip: "主要都市の中央駅は Hbf (Hauptbahnhof) と略記される。Sバーン（近郊電車）やUバーン（地下鉄）との乗換拠点" },
     { cat: "rail", catLabel: "鉄道・移動", de: "Eine Fahrkarte nach München, bitte.", kana: "アイネ ファールカルテ ナーハ ミュンヘン ビッテ", jp: "ミュンヘン行きの切符を1枚お願いします。", tip: "往復なら hin und zurück（ヒン ウント ツリュク）。券売機は英語表示にも切り替えられる" },
     { cat: "rail", catLabel: "鉄道・移動", de: "Von welchem Gleis fährt der Zug ab?", kana: "フォン ヴェルヒェム グライス フェーアト デア ツーク アップ", jp: "その列車は何番線から出発しますか？", tip: "ドイツ鉄道（DB）は直前のホーム変更（Gleiswechsel）が珍しくないため、電光掲示板の Gleis 表示を要チェック" },
-    { cat: "rail", catLabel: "鉄道・移動", de: "Ist dieser Platz noch frei?", kana: "イスト ディーザー プラッツ ノッホ フライ", jp: "この席はまだ空いていますか？", tip: "ICEなど長距離列車で指定席表示（ggf. freigeben 等）がない席に座る前のマナーとして必ず一言かけます" },
+    { cat: "rail", catLabel: "鉄道・移動", de: "Ist dieser Platz noch frei?", kana: "イスト ディーザー プラッツ ノッホ フライ", jp: "この席はまだ空いていますか？", tip: "ICEなど長距離列車で指定席表示（ggf. freigeben 等）がない席に座る前のマナーとして必ず一言かける" },
     { cat: "rail", catLabel: "鉄道・移動", de: "Muss ich hier umsteigen?", kana: "ムス イヒ ヒーア ウムシュタイゲン", jp: "ここで乗り換える必要がありますか？", tip: "umsteigen は分離動詞。「Wo muss ich aussteigen?（どこで降りればいいですか？）」も合わせて覚えると安心" },
 
     // 買い物・ホテル
